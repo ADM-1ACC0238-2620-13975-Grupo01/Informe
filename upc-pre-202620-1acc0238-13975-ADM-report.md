@@ -11907,7 +11907,7 @@ La suite de pruebas del backend (Anitec.Platform.Tests) crece de 150 a 226 prueb
 
 Los totales de Android a la fecha son 309 pruebas unitarias y 42 instrumentadas (BottomNavigationTest 4, MigrationTest 3, pruebas de Room 8, ComponentAccessibilityTest 8, CriticalFlowsIntegrationTest 10, AnimalImageUploaderTest 5 y CriticalFlowsUiTest 4). Las pruebas de interfaz usan un servidor falso, no el backend real; la verificación contra el backend real se hizo a mano en el emulador y se describe en la sección 4.2.3.6. Los recordatorios (notificación y permiso) no tienen pruebas de interfaz: se verificaron a mano y su lógica tiene pruebas unitarias.
 
-**Pruebas de Flutter.** Corren en la JVM de Dart con `flutter test`; las pantallas se prueban con repositorios simulados o con una base drift en memoria y un cliente HTTP que responde desde una tabla y registra cada petición. La guía docs/testing.md del repositorio describe los auxiliares y la revisión manual en el emulador.
+**Pruebas de Flutter.** Corren en la JVM de Dart con flutter test; las pantallas se prueban con repositorios simulados o con una base drift en memoria y un cliente HTTP que responde desde una tabla y registra cada petición. La guía docs/testing.md del repositorio describe los auxiliares y la revisión manual en el emulador.
 
 | Test ID | Carpeta de pruebas | Qué verifica | Historias relacionadas | Pruebas | Tipo |
 |---|---|---|---|---:|---|

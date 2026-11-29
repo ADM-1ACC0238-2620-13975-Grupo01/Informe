@@ -34,7 +34,7 @@ Los criterios de éxito quedan planteados como metas para una siguiente etapa de
 
 ## Recomendaciones
 
-**Corto plazo:** Se recomienda completar las historias del Sprint 3 que siguen pendientes o parciales (sección 4.2.3.1), redesplegar el backend y distribuir las nuevas versiones, y verificar los flujos principales de Android y Flutter contra el backend publicado, con especial atención a la autorización, la sincronización y la recuperación ante fallos.
+**Corto plazo:** Se recomienda implementar la historia del Sprint 3 que sigue pendiente (US-018, sección 4.2.3.1), distribuir las nuevas versiones, y verificar los flujos principales de Android y Flutter contra el backend publicado, con especial atención a la autorización, la sincronización y la recuperación ante fallos.
 
 **Corto plazo:** Se recomienda fortalecer la autenticación y autorización del sistema, definiendo permisos por rol para ganaderos, veterinarios y administradores. Esto permitiría proteger los endpoints sensibles y asegurar que cada usuario solo acceda a la información correspondiente a su perfil.
 
