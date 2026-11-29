@@ -89,6 +89,7 @@ Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicacion
 | 3.3 | 25/10/2026 | Josep Eliu Melgarejo Quiroz | Actualización del registro de versiones, del Project Report Collaboration Insights, del Student Outcome y del anexo F para el AV2. |
 | 3.4 | 03/11/2026 | Luciana Celeste Sanchez Silva | Mejora de las User Stories de IAM y su trazabilidad, incorporación de requisitos no funcionales y corrección de referencias en formato APA 7, ortografía y espaciado. |
 | 4.0 | 23/11/2026 | Josep Eliu Melgarejo Quiroz | Documentación del Sprint 3 en el capítulo IV (4.2.3): planificación, Sprint Backlog, evidencias de desarrollo, pruebas, ejecución, servicios y despliegue, con el estado de las historias a la fecha; actualización de las conclusiones. |
+| 4.1 | 29/11/2026 | Josep Eliu Melgarejo Quiroz | Actualización de la sección 4.2.3 con la aplicación Flutter 1.1.0: persistencia local y sincronización, paridad funcional con Android para los dos roles, accesibilidad, pruebas, evidencias de ejecución y estado del despliegue. |
 
 
 <div style="page-break-before: always;"></div>
@@ -11670,7 +11671,7 @@ Las capturas siguientes muestran los analíticos de colaboración y de commits d
 
 ## 4.2.3. Sprint 3
 
-El Sprint 3 corresponde al TB2 y completa el producto según el Product Backlog: el consentimiento del ganadero sobre el acceso veterinario, las notificaciones locales de las actividades, la sincronización con claves de idempotencia y detección de conflictos, la accesibilidad y la automatización de las pruebas de los flujos críticos. Su alcance avanza en las ramas feature/TS-007-idempotent-sync del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>) y feature/TS-007-US-020-android-sync-and-consent de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>), cuyos commits aún no están integrados en main. Esta sección documenta lo construido y verificado hasta el 2026-11-23 y señala de forma explícita lo que sigue pendiente: la persistencia local y la paridad con el Sprint 3 en Flutter, la corrección de registros sanitarios con trazabilidad, las mediciones de seguridad, rendimiento y recuperación, el redespliegue del servicio publicado y la nueva distribución en Firebase App Distribution.
+El Sprint 3 corresponde al TB2 y completa el producto según el Product Backlog: el consentimiento del ganadero sobre el acceso veterinario, las notificaciones locales de las actividades, la sincronización con claves de idempotencia y detección de conflictos, la accesibilidad y la automatización de las pruebas de los flujos críticos. Su alcance avanza en las ramas feature/TS-007-idempotent-sync del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>) y feature/TS-007-US-020-android-sync-and-consent de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>), cuyos commits aún no están integrados en main, y feature/TS-006-flutter-foundation de la aplicación Flutter (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>). Esta sección documenta lo construido y verificado hasta el 2026-11-23 en el backend y en Android y hasta el 2026-11-29 en Flutter, y señala de forma explícita lo que sigue pendiente: la corrección de registros sanitarios con trazabilidad, las mediciones de seguridad, rendimiento y recuperación, el redespliegue del servicio publicado y la nueva distribución en Firebase App Distribution.
 
 <a id="toc-4-2-3-1-sprint-planning-3"></a>
 
@@ -11694,29 +11695,29 @@ La planificación del Sprint 3 mantiene las 17 historias y los 82 Story Points q
   <tr><th>Sum of Story Points</th><td>82</td></tr>
 </table>
 
-La tabla siguiente lista las 17 historias comprometidas, sus Story Points y su estado a la fecha de redacción (2026-11-23). «Completa» indica que se cumplen los criterios de aceptación en la aplicación Android y en el backend; «Parcial» indica lo que falta, y «Pendiente» que aún no se ha iniciado. La aplicación Flutter no se modificó en este sprint hasta la fecha.
+La tabla siguiente lista las 17 historias comprometidas, sus Story Points y su estado a la fecha de redacción (2026-11-23). «Completa» indica que se cumplen los criterios de aceptación en la aplicación Android y en el backend (y en Flutter, en las historias que lo mencionan); «Parcial» indica lo que falta, y «Pendiente» que aún no se ha iniciado. La aplicación Flutter se actualizó hasta el 2026-11-29 (versión 1.1.0) y se refleja en las historias TS-006, TS-009, TS-012, US-042 y TS-014.
 
 | ID | Título | Story Points | Estado a la fecha |
 |---|---|---:|---|
 | US-020 | Recibir una solicitud de seguimiento veterinario | 3 | Completa: el veterinario solicita acceso (queda Pending) y el ganadero ve la solicitud, con una insignia en el menú. |
 | US-021 | Aceptar o rechazar acceso veterinario | 3 | Completa: el ganadero acepta o rechaza; solo un vínculo aceptado da acceso a sus datos. |
 | US-022 | Revocar el acceso de un veterinario | 3 | Completa: la revocación pide confirmación y el veterinario deja de ver al ganadero. |
-| TS-009 | Implementar notificaciones móviles | 5 | Completa en Android: notificaciones locales programadas con WorkManager y permiso POST_NOTIFICATIONS. No se usa un servicio de notificaciones remotas. Flutter pendiente. |
+| TS-009 | Implementar notificaciones móviles | 5 | Completa en Android: notificaciones locales programadas con WorkManager y permiso POST_NOTIFICATIONS. No se usa un servicio de notificaciones remotas. En Flutter se programa una alarma local por actividad abierta con flutter_local_notifications, con el mismo aviso a las 08:00 y el mismo permiso. |
 | US-027 | Recibir una notificación de actividad | 5 | Completa en Android con una limitación: el aviso llega a las 08:00 hora del dispositivo del día de la actividad, sin hora configurable. |
 | US-019 | Programar un control sanitario posterior | 3 | Completa con una limitación: la fecha del próximo control crea una actividad programada, pero esa actividad no queda enlazada al registro sanitario (al editar la fecha se crea otra). |
 | US-028 | Atender o reprogramar una actividad | 3 | Completa: atender, reprogramar (sin días pasados) y cancelar con confirmación. |
-| TS-006 | Implementar persistencia local en Flutter | 5 | Pendiente. |
+| TS-006 | Implementar persistencia local en Flutter | 5 | Completa: base SQLite con drift y nueve tablas equivalentes a las de Room, repositorios que leen siempre de la caché, cola de operaciones con clave de idempotencia, versiones y conflicto 412, y envío de la cola en primer plano y, con la aplicación cerrada, con WorkManager. |
 | TS-007 | Implementar sincronización idempotente | 8 | Completa en el backend y en Android: cada operación en cola conserva una sola clave en todos sus reintentos. |
 | US-032 | Resolver errores o conflictos de sincronización | 8 | Parcial: los conflictos de edición se detectan y se resuelven con tres opciones; el envío de If-Match se hizo en las ediciones, pero no en las eliminaciones ni en el cambio de estado de un animal. |
 | US-018 | Corregir un registro sanitario con trazabilidad | 5 | Pendiente. |
-| TS-012 | Aplicar internacionalización y accesibilidad móvil | 5 | Parcial: textos en inglés y español ya existentes; contraste WCAG AA corregido y verificado con una prueba. Quedan pantallas por auditar y Flutter. |
-| US-042 | Utilizar la aplicación con necesidades de accesibilidad | 5 | Parcial: nombres accesibles, tamaño táctil y texto al 200 % revisados en las pantallas principales; falta recorrer TalkBack con gestos en cada pantalla. |
+| TS-012 | Aplicar internacionalización y accesibilidad móvil | 5 | Parcial: textos en inglés y español ya existentes; contraste WCAG AA corregido y verificado con una prueba en Android. En Flutter, 45 comprobaciones automáticas (tamaño táctil de 48 dp, nombres accesibles, contraste y texto al 200 %) en las pestañas de los dos roles y en los formularios principales. Quedan pantallas de Android por auditar. |
+| US-042 | Utilizar la aplicación con necesidades de accesibilidad | 5 | Parcial: nombres accesibles, tamaño táctil y texto al 200 % revisados en las pantallas principales de Android y de Flutter (en Flutter también en el emulador con la letra del sistema al 200 %); falta recorrer TalkBack con gestos en cada pantalla. |
 | US-046 | Proteger las credenciales y los datos sensibles | 5 | Pendiente. |
 | US-047 | Obtener respuestas oportunas en operaciones frecuentes | 3 | Pendiente. |
 | US-048 | Recuperar una operación ante fallos temporales | 5 | Pendiente. |
-| TS-014 | Automatizar pruebas de los flujos móviles críticos | 8 | Parcial: pruebas unitarias, de integración y de interfaz en Android y del backend; Flutter sin cambios. |
+| TS-014 | Automatizar pruebas de los flujos móviles críticos | 8 | Parcial: pruebas unitarias, de integración y de interfaz en Android y del backend; en Flutter, de 88 a 692 pruebas automáticas (cola, conflictos, envío en segundo plano, repositorios, pantallas y accesibilidad), sin pruebas de integración en dispositivo. |
 
-Con ese criterio, 8 de las 17 historias (33 Story Points) están completas, 4 (26 Story Points) están parciales y 5 (23 Story Points) están pendientes. El estado final se confirmará al cerrar el sprint.
+Con ese criterio, 9 de las 17 historias (38 Story Points) están completas, 4 (26 Story Points) están parciales y 4 (18 Story Points) están pendientes. El estado final se confirmará al cerrar el sprint.
 
 <a id="toc-4-2-3-2-aspect-leaders-and-collaborators"></a>
 
@@ -11728,7 +11729,7 @@ La matriz LACX indica un líder (L) y los colaboradores (C) de cada aspecto del 
 |---|---|
 | UX/UI | Pantallas de solicitudes del ganadero, diálogo de conflicto, tarjeta de acciones de la actividad y aviso de notificaciones. |
 | Android | Consentimiento, conflictos, recordatorios, acciones de actividad, próximo control, accesibilidad y pruebas. |
-| Flutter | Sin cambios en este sprint hasta la fecha (TS-006 pendiente). |
+| Flutter | Base local con drift, cola y sincronización (también en segundo plano), navegación por rol, los módulos de ganadería, sanidad, actividades con recordatorios, veterinario y consentimiento, finanzas, analíticas, dispositivos, suscripciones con Stripe y escáner, accesibilidad y pruebas (versión 1.1.0). |
 | Backend | Consentimiento veterinario, idempotencia, versiones y conflictos, y sus pruebas. |
 | Landing Page | Sin cambios en este sprint. |
 | Testing | Pruebas del backend, pruebas de integración y de interfaz de Android. |
@@ -11768,19 +11769,27 @@ El Sprint Backlog descompone las historias en tareas comprobables. El Sprint 3 s
 | TS-014 | Automatizar pruebas de los flujos móviles críticos | T-074 | Pruebas de integración de Android | Repositorios, cola y caché sobre Room y Retrofit reales contra un servidor falso que sigue las reglas del API. | Pendiente | Pendiente | Done |
 | TS-014 | Automatizar pruebas de los flujos móviles críticos | T-075 | Pruebas de interfaz de Android | Pruebas de punta a punta con Hilt: inicio de sesión, aceptar y revocar un acceso, y conflicto de edición. | Pendiente | Pendiente | Done |
 | Sin historia | Documentación | T-076 | Documentar el Sprint 3 en el informe | Sección 4.2.3, actualización del registro de versiones y de las conclusiones. | Pendiente | Pendiente | In-Process |
-| TS-006 | Implementar persistencia local en Flutter | T-077 | Persistencia local en Flutter | Caché local en la aplicación Flutter. | Pendiente | Pendiente | To-Do |
+| TS-006 | Implementar persistencia local en Flutter | T-077 | Persistencia local en Flutter | Base SQLite con drift (nueve tablas: fincas, corrales, animales, eventos sanitarios, actividades, movimientos, clientes, dispositivos y operaciones pendientes), repositorios que leen de la caché y la reemplazan desde la API conservando los registros creados sin conexión, y limpieza al cerrar sesión o ante un 401. | Pendiente | Pendiente | Done |
 | US-018 | Corregir un registro sanitario con trazabilidad | T-078 | Corrección de registros sanitarios | Corregir un registro conservando su historial. | Pendiente | Pendiente | To-Do |
 | US-046, US-047, US-048 | Seguridad, rendimiento y recuperación | T-079 | Mediciones de calidad | Protección de credenciales, tiempos de respuesta de operaciones frecuentes y recuperación ante fallos temporales. | Pendiente | Pendiente | To-Do |
 | TS-015 | Configurar compilación y distribución de versiones móviles | T-080 | Redesplegar y distribuir | Redespliegue del backend en Render (las migraciones se aplican al iniciar) y nueva versión de las aplicaciones en Firebase App Distribution. | Pendiente | Pendiente | To-Do |
+| TS-006, TS-007, US-031, US-032 | Sincronización en Flutter | T-081 | Cola, conflictos y navegación por rol en Flutter | Cola de operaciones con Idempotency-Key reutilizada en los reintentos, procesador con la misma clasificación de errores que Android, If-Match y diálogo de conflicto con lo que difiere, barra de estado de la sincronización, registro de usuario y barra inferior por rol. | Pendiente | Pendiente | Done |
+| US-008 a US-013, US-044, US-045 | Ganadería en Flutter | T-082 | Fincas, corrales y animales en Flutter | Lista con búsqueda, filtros y acciones por lote, ficha, formulario individual y por lote, foto desde cámara o galería con reducción y subida, y pantallas de fincas y corrales. | Pendiente | Pendiente | Done |
+| US-014 a US-019, US-025 a US-028, TS-009 | Sanidad y actividades en Flutter | T-083 | Sanidad, actividades y recordatorios en Flutter | Registros sanitarios con la regla del próximo control y su actividad de seguimiento, actividades con atender, reprogramar y cancelar, y una notificación local a las 08:00 por actividad abierta que se cancela al atenderla. | Pendiente | Pendiente | Done |
+| US-020 a US-024, US-036 | Veterinario y consentimiento en Flutter | T-084 | Veterinario y consentimiento en Flutter | Inicio del veterinario, pacientes de los clientes que aceptaron, historial clínico, clientes con su estado y pantalla del ganadero para aceptar, rechazar y revocar con insignia de pendientes. | Pendiente | Pendiente | Done |
+| US-035, US-037 | Finanzas, analíticas y dispositivos en Flutter | T-085 | Finanzas, analíticas y dispositivos en Flutter | Movimientos con resumen en céntimos y alta sin conexión, gráficas calculadas desde la caché según el rol y dispositivos IoT con su historial de lecturas. | Pendiente | Pendiente | Done |
+| US-033, US-034, US-038 a US-040, TS-010, TS-011 | Suscripciones y escáner en Flutter | T-086 | Pagos con Stripe y escáner QR en Flutter | Planes, pago en Custom Tab con retorno por el enlace anitec://subscriptions y confirmación con el backend, historial de pagos, y escáner con cámara o código escrito que resuelve el animal desde la caché. | Pendiente | Pendiente | Done |
+| TS-007, TS-012, US-042, TS-014 | Calidad en Flutter | T-087 | Envío en segundo plano, accesibilidad y pruebas | WorkManager para enviar la cola con la aplicación cerrada, conexión SQLite compartida entre ambos procesos, 45 comprobaciones de accesibilidad y 692 pruebas automáticas. | Pendiente | Pendiente | Done |
+| TS-015 | Configurar compilación y distribución de versiones móviles | T-088 | Versión 1.1.0 de Flutter | Versión 1.1.0+2, APK release firmado con la misma clave de la 1.0.0 y comprobación de la actualización sobre la 1.0.0; falta subirlo a Firebase App Distribution. | Pendiente | Pendiente | In-Process |
 
 | Métrica | Valor |
 |---|---|
 | Historias comprometidas | 17 |
 | Story Points comprometidos | 82 |
-| Historias completas / parciales / pendientes | 8 / 4 / 5 |
-| Story Points completos / parciales / pendientes | 33 / 26 / 23 |
-| Tareas | 19 |
-| Tareas completadas (Done) | 14 de 19 |
+| Historias completas / parciales / pendientes | 9 / 4 / 4 |
+| Story Points completos / parciales / pendientes | 38 / 26 / 18 |
+| Tareas | 27 |
+| Tareas completadas (Done) | 22 de 27 |
 | Horas estimadas | Pendiente de completar por el equipo |
 
 <a id="toc-4-2-3-4-development-evidence-for-sprint-review"></a>
@@ -11791,7 +11800,7 @@ Esta sección registra los commits que contribuyen al alcance del Sprint 3. Todo
 
 - **Backend (anitec-backend).** El veterinario solicita acceso y el vínculo nace Pending; el ganadero lo acepta, lo rechaza o lo revoca, y solo un vínculo Accepted da acceso a sus datos (los totales del cliente, antes visibles para cualquier vínculo, ahora salen en cero hasta que se acepta). Cualquier POST autenticado admite Idempotency-Key: la primera respuesta exitosa se guarda por usuario y clave y se repite, marcada con Idempotent-Replayed, sin repetir el efecto. Animales, eventos sanitarios, actividades y registros financieros llevan una version que sube en cada cambio; PUT, PATCH y DELETE comprueban If-Match y responden 412 con la copia actual cuando la versión no coincide. Tres migraciones nuevas: AddVeterinarianLinkClosedAt, AddIdempotencyRecords y AddRecordVersions.
 - **Aplicación Android (anitec-android).** Claves de idempotencia por operación en la cola sin conexión (Room v8), pantalla «Veterinarios» del ganadero con insignia, solicitud de acceso del veterinario, detección y resolución de conflictos de edición (Room v9), recordatorios locales de las actividades con permiso de notificaciones, acciones de atender, reprogramar y cancelar, próximo control sanitario como actividad, corrección de contraste WCAG AA, nombres accesibles y texto al 200 %, y pruebas de integración y de interfaz.
-- **Aplicación Flutter (anitec-flutter).** Sin cambios en este sprint hasta la fecha.
+- **Aplicación Flutter (anitec-flutter).** Versión 1.1.0 con el mismo alcance que Android para el ganadero y el veterinario. Una base local con drift, de la que leen todas las pantallas, y una cola de operaciones con claves de idempotencia, If-Match y diálogo de conflicto; el envío de la cola también ocurre con la aplicación cerrada, mediante WorkManager. Navegación por rol con barra inferior, registro de usuario, y los módulos de ganadería (con foto y alta por lote), sanidad, actividades con recordatorios a las 08:00, veterinario y consentimiento, finanzas, analíticas, dispositivos, suscripciones con pago en Stripe y escáner de códigos. Accesibilidad verificada con pruebas automáticas y 692 pruebas en total. El trabajo se dividió en una base común y cinco módulos que se construyeron en paralelo en ramas separadas y se fusionaron después en feature/TS-006-flutter-foundation; la tabla siguiente lista los commits con cambios de código, sin las fusiones ni las actualizaciones de dependencias.
 - **Informe.** Sección 4.2.3 y las capturas de las pruebas locales de Android del Sprint 3.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
@@ -11818,12 +11827,44 @@ Esta sección registra los commits que contribuyen al alcance del Sprint 3. Todo
 | anitec-android | feature/TS-007-US-020-android-sync-and-consent | 8c5ac7f | docs(a11y): record the accessibility and contrast review (TS-012) | docs/accessibility-review.md con la manera de verificar, los nueve hallazgos con su corrección y lo que queda pendiente. | 2026-11-23 |
 | anitec-android | feature/TS-007-US-020-android-sync-and-consent | 6a589c2 | test(integration): exercise the critical flows over real Room and Retrofit (TS-014) | Servidor falso que sigue las reglas del API (claves de idempotencia, versiones, 412 y respuestas del consentimiento) con el que repositorios, cola y caché se ejecutan juntos en un dispositivo. | 2026-11-23 |
 | anitec-android | feature/TS-007-US-020-android-sync-and-consent | cc7ff0b | test(ui): end-to-end UI tests of the critical flows with Hilt (TS-014) | La aplicación real con Hilt reemplazando la red por el servidor falso y la base por una en memoria: inicio de sesión, aceptar y revocar un acceso y conflicto de edición; ejecutor personalizado con HiltTestApplication y docs/testing.md. | 2026-11-23 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 29d524d | feat(data): add the local cache, cache-first repositories and offline outbox (TS-006, TS-007) | Base de datos drift con nueve tablas, repositorios que leen de la caché y la reemplazan desde la API conservando los registros con id negativo, y cola de operaciones con Idempotency-Key. | 2026-11-28 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 6dfc460 | test(sync): cover the outbox, the processor, conflicts, the refresh order and the role scope (TS-014) | Pruebas de la cola, del procesador de errores, de los conflictos, del orden de refresco y de la visibilidad por rol. | 2026-11-28 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 4587f7e | feat(app): add the role-based shell, the More tab, the sync banner and sign-up (US-004, US-007, US-031) | Barra inferior por rol y navegación lateral en pantallas anchas, pestaña Más con las entradas de cada módulo, barra de estado de la sincronización, registro de usuario y acceso del veterinario. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | d9f23fe | feat(sync): add the reusable edit conflict dialog and the module guide (US-032) | Diálogo que muestra lo que difiere entre la edición del usuario y la copia del servidor, y guía docs/module-guide.md para construir módulos en paralelo. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 321ca08 | feat(livestock): add write operations, drafts and search rules to the repository (US-008, US-009, US-010, US-011) | Altas, ediciones y eliminaciones de animales, fincas y corrales; borradores y reglas de búsqueda como en Android. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 5df3bc7 | feat(livestock): add the animals tab with search, filters and bulk actions (US-008, US-012) | Pestaña Animales con búsqueda, filtros por finca, corral, tipo y estado, selección múltiple y acciones por lote. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | ed84af4 | feat(livestock): add the animal record, the animal form with batch and photo, and the farm and corral screens (US-009, US-010, US-011, US-013, US-044, US-045) | Ficha del animal, formulario individual y por lote, foto desde cámara o galería reducida y subida, y pantallas de fincas y corrales. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 02fff8c | feat(sanitary): add health event create, edit and delete with offline create and conflict handling (US-014, US-019) | Alta sin conexión, edición y eliminación con If-Match y tratamiento del conflicto. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 488afd3 | feat(sanitary): replace the Health tab with the real list, filters and delete (US-014) | Pestaña Sanidad con lista, filtros por tipo y animal y eliminación con confirmación. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 02b6ec7 | feat(sanitary): add the health event form with the next-check rule and the follow-up activity (US-014, US-015, US-016, US-019) | Formulario con la regla de la fecha del próximo control y la actividad de seguimiento para el ganadero. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | f1a60e0 | feat(activities): add activity create, edit and delete with offline create and conflict handling (US-025, US-026, US-028) | Altas sin conexión, ediciones y eliminaciones de actividades contra la versión vigente. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | fb6afa9 | feat(activities): replace the Activities tab with the real list and the attend, reschedule and cancel actions (US-025, US-026, US-028) | Pestaña Actividades con filtros y las acciones atender, reprogramar y cancelar. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | ebc8ca1 | feat(activities): add the activity form with the past-date rule and the veterinarian's client (US-025, US-026, US-028) | Formulario que rechaza días pasados y, para el veterinario, elige entre sus clientes aceptados. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 95859f0 | feat(reminders): schedule one 08:00 notification per open activity, with a More tab switch and tap-to-open (TS-009, US-027) | Una notificación local a las 08:00 por actividad abierta, reconciliada con la caché, con permiso POST_NOTIFICATIONS, interruptor en Más y apertura de la actividad al tocarla. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 99e6e32 | feat(veterinary): ask a rancher for access, list available ranchers and remove clients (US-020) | Solicitud de acceso del veterinario, ganaderos disponibles y retiro de clientes. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 79ee7a3 | feat(veterinary): compute patients, client summaries, dashboard and history from the cache (US-021, US-023) | Pacientes, resúmenes por cliente, panel e historial calculados solo con los clientes que aceptaron. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 37dd753 | feat(veterinary): add the dashboard, patients tab, clinical history and clients screens (US-020, US-023, US-024) | Inicio del veterinario, pestaña Pacientes, historial clínico y pantalla de clientes. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 15325c9 | feat(consent): let the rancher accept, reject and revoke veterinarian access (US-020, US-021, US-022) | Pantalla del ganadero para aceptar, rechazar y revocar, con la insignia de solicitudes pendientes. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | baa0280 | feat(financial): add offline create, versioned edit and delete to the repository (US-035) | Alta sin conexión de movimientos, edición con versión y eliminación; importes en céntimos. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | bb6b8fd | feat(financial): add the movements list, filters, form and More entry (US-035) | Lista con resumen de ingresos, gastos y balance, filtros, formulario y entrada en Más. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 1521bea | feat(devices): add create, edit, delete and reading history to the repository (US-037) | Altas, ediciones, eliminaciones e historial de lecturas de los dispositivos. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | cc806e1 | feat(devices): add the devices list, form, reading history and More entry (US-037) | Pantallas de dispositivos, formulario e historial de lecturas. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 8b0878e | feat(analytics): add the analytics screen with donut, bar and line charts (US-037) | Gráficas de dona, barras y líneas calculadas desde la caché según el rol. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 67ee321 | feat(subscriptions): add plans, payments and the Stripe checkout return (US-038, US-039, US-040, TS-011) | Planes, pago en Custom Tab con retorno por anitec://subscriptions, validación del identificador de sesión y confirmación con el backend. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | ea5a89f | feat(scanner): scan animal tags with the camera or by typing, and open the record (US-033, US-034, TS-010) | Escáner con cámara o código escrito que resuelve el animal desde la caché, también sin conexión. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 2877f75 | feat(android): add the camera permission, the anitec deep link and the browser queries (US-033, TS-011) | Permiso de cámara, filtro de intención para anitec://subscriptions y consulta del navegador. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | c270cc8 | feat(app): start the activity reminders and the checkout return listener with the app (TS-009, TS-011) | Arranque de los recordatorios y del oyente del retorno de Stripe al abrir la aplicación. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | dc5502f | build(android): compile against API 37 for flutter_local_notifications and androidx.core 1.19 | compileSdk 37 requerido por las dependencias de notificaciones, con el aviso de AGP 9.1.0 suprimido. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | d8d4c80 | feat(sync): send the offline queue in the background with WorkManager (TS-007, US-031) | Trabajo periódico de 15 minutos y trabajo inmediato al encolar, con restricción de red, que envía la cola con la aplicación cerrada con el mismo procesador. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 6d76a7f | feat(a11y): meet contrast, labels and 200% text on the main screens, with tests (US-042, TS-012) | Verde para texto pequeño con contraste 5,7:1, selector de idioma bajo el título, etiqueta en la casilla de términos y filas que no desbordan; 45 comprobaciones automáticas. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 6c2514b | fix(db): share one SQLite connection between the app and the background sync, and report local database failures (TS-006, TS-007) | Defecto hallado al actualizar sobre la 1.0.0: la aplicación y el trabajo en segundo plano abrían a la vez el archivo y fallaba con «database is locked»; ahora comparten una conexión y un fallo local se informa como error de refresco. | 2026-11-29 |
+| anitec-flutter | feature/TS-006-flutter-foundation | 47a1ed9 | docs: describe the 1.1.0 scope, offline sync and how it is tested | README con el alcance 1.1.0, la sincronización y la accesibilidad, y docs/testing.md con la organización de las pruebas y la revisión manual. | 2026-11-29 |
 
 <a id="toc-4-2-3-5-testing-suite-evidence-for-sprint-review"></a>
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-La suite de pruebas del backend (Anitec.Platform.Tests) crece de 150 a 226 pruebas, todas en verde. La aplicación Android pasa de 214 a 309 pruebas unitarias y de 16 a 42 instrumentadas. La aplicación Flutter conserva sus 88 pruebas porque no se modificó en este sprint. Las pruebas del backend siguen el esquema de la sección 4.2.1.5: una API en memoria con SQLite y el entorno Testing.
+La suite de pruebas del backend (Anitec.Platform.Tests) crece de 150 a 226 pruebas, todas en verde. La aplicación Android pasa de 214 a 309 pruebas unitarias y de 16 a 42 instrumentadas. La aplicación Flutter pasa de 88 a 692 pruebas automáticas, todas en verde. Las pruebas del backend siguen el esquema de la sección 4.2.1.5: una API en memoria con SQLite y el entorno Testing.
 
 | Tipo | Herramientas | Carpeta del proyecto | Sprint 2 | Sprint 3 |
 |---|---|---|---:|---:|
@@ -11860,6 +11901,30 @@ La suite de pruebas del backend (Anitec.Platform.Tests) crece de 150 a 226 prueb
 
 Los totales de Android a la fecha son 309 pruebas unitarias y 42 instrumentadas (BottomNavigationTest 4, MigrationTest 3, pruebas de Room 8, ComponentAccessibilityTest 8, CriticalFlowsIntegrationTest 10, AnimalImageUploaderTest 5 y CriticalFlowsUiTest 4). Las pruebas de interfaz usan un servidor falso, no el backend real; la verificación contra el backend real se hizo a mano en el emulador y se describe en la sección 4.2.3.6. Los recordatorios (notificación y permiso) no tienen pruebas de interfaz: se verificaron a mano y su lógica tiene pruebas unitarias.
 
+**Pruebas de Flutter.** Corren en la JVM de Dart con `flutter test`; las pantallas se prueban con repositorios simulados o con una base drift en memoria y un cliente HTTP que responde desde una tabla y registra cada petición. La guía docs/testing.md del repositorio describe los auxiliares y la revisión manual en el emulador.
+
+| Test ID | Carpeta de pruebas | Qué verifica | Historias relacionadas | Pruebas | Tipo |
+|---|---|---|---|---:|---|
+| TEST-FL-01 | livestock | Reglas de los animales, repositorio (peticiones, filas y alta sin conexión), lista con filtros y acciones por lote, ficha, formulario individual y por lote, foto, fincas y corrales. | US-008 a US-013, US-044, US-045 | 117 | Unitaria y de widget |
+| TEST-FL-02 | app | Navegación por rol, pestaña Más, panel de inicio calculado desde la caché, flujo completo de la aplicación y accesibilidad (45 comprobaciones de tamaño táctil, etiquetas, contraste y texto al 200 %). | US-004, US-007, US-042, TS-012 | 97 | Unitaria y de widget |
+| TEST-FL-03 | veterinary | Pacientes y resúmenes de los clientes aceptados, panel, historial clínico, clientes y solicitud de acceso. | US-020, US-021, US-023, US-024 | 66 | Unitaria y de widget |
+| TEST-FL-04 | activities | Reglas de las actividades y su orden, repositorio, lista con filtros, formulario con la regla de días pasados y acciones atender, reprogramar y cancelar. | US-025, US-026, US-028 | 53 | Unitaria y de widget |
+| TEST-FL-05 | subscriptions | Analizador del retorno de Stripe con validación del identificador, repositorio, planes, historial y pantalla de resultado. | US-038 a US-040, TS-011 | 53 | Unitaria y de widget |
+| TEST-FL-06 | core | Cliente HTTP y errores, sesión y cierre ante un 401, idioma, paridad de claves entre inglés y español, diálogo de conflicto y base compartida entre procesos. | US-032, TS-006, TS-012 | 45 | Unitaria y de widget |
+| TEST-FL-07 | sanitary | Reglas, repositorio, lista, formulario con la fecha del próximo control y la actividad de seguimiento. | US-014 a US-016, US-019 | 45 | Unitaria y de widget |
+| TEST-FL-08 | sync | Cola y procesador (clasificación de errores, claves reutilizadas y renumeración del animal creado sin conexión), orden de refresco, barra de estado y envío en segundo plano. | TS-006, TS-007, US-031 | 44 | Unitaria |
+| TEST-FL-09 | financial | Importes en céntimos y resumen, repositorio con alta sin conexión y versión, lista, filtros y formulario. | US-035 | 40 | Unitaria y de widget |
+| TEST-FL-10 | scanner | Resolución de la etiqueta desde la caché según el rol, controlador y pantalla con cámara simulada. | US-033, US-034, TS-010 | 28 | Unitaria y de widget |
+| TEST-FL-11 | devices | Alcance de los dispositivos, repositorio e historial de lecturas, pantalla. | US-037 | 27 | Unitaria y de widget |
+| TEST-FL-12 | data | Repositorios de la capa de datos y visibilidad por rol. | TS-006 | 22 | Unitaria |
+| TEST-FL-13 | consent | Repositorio del consentimiento y pantalla del ganadero con aceptar, rechazar y revocar. | US-020 a US-022 | 20 | Unitaria y de widget |
+| TEST-FL-14 | iam | Controlador de inicio de sesión y registro de usuario. | US-004, US-007 | 15 | Unitaria y de widget |
+| TEST-FL-15 | reminders | Plan de recordatorios, programador simulado, interruptor y apertura de la actividad desde la notificación. | TS-009, US-027 | 14 | Unitaria y de widget |
+| TEST-FL-16 | analytics | Calculadora de las gráficas y pantalla por rol. | US-037 | 6 | Unitaria y de widget |
+
+Las pruebas de Flutter usan repositorios simulados o un cliente HTTP falso, no el backend real. Lo que una prueba no alcanza se verificó a mano en el emulador y contra el servicio publicado (sección 4.2.3.6): la notificación que se muestra a las 08:00 y la lectura de un código QR real con la cámara no tienen verificación, y el pago con Stripe solo se comprobó a mano.
+
+
 <a id="toc-4-2-3-6-execution-evidence-for-sprint-review"></a>
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
@@ -11873,7 +11938,13 @@ Las capturas de esta sección se tomaron en el emulador Medium_Phone_API_37.0 (A
 | Android | Conflicto de edición con la versión del servidor | Emulador, backend local | Figura 4.2.3.6.5 | Completado |
 | Android | Actividades: acciones, permiso y notificación recibida | Emulador, backend local | Figuras 4.2.3.6.6 a 4.2.3.6.11 | Completado |
 | Android (veterinario) | Validación de la fecha del próximo control | Emulador, backend local | Figura 4.2.3.6.12 | Completado |
-| Flutter | Sin cambios en este sprint hasta la fecha | — | — | Pendiente |
+| Flutter (ganadero) | Lista de animales con filtros | Emulador, backend local | Figura 4.2.3.6.13 | Completado |
+| Flutter (ganadero) | Alta sin conexión y aviso de cambio pendiente | Emulador, backend local | Figura 4.2.3.6.14 | Completado |
+| Flutter | Conflicto de edición (412) | Emulador, backend local | Figura 4.2.3.6.15 | Completado |
+| Flutter (veterinario) | Inicio del veterinario | Emulador, backend local | Figura 4.2.3.6.16 | Completado |
+| Flutter | Escáner de etiquetas con cámara y código escrito | Emulador, backend local | Figura 4.2.3.6.17 | Completado |
+| Flutter | Texto del sistema al 200 % | Emulador, backend local | Figura 4.2.3.6.18 | Completado |
+| Flutter | Pago con Stripe en modo de prueba y plan activo | Emulador, backend publicado en Render | Figuras 4.2.3.6.19 a 4.2.3.6.21 | Completado |
 | Distribución | Instalación de la nueva versión desde Firebase App Distribution | Dispositivo físico | — | Pendiente de captura |
 
 **Consentimiento del ganadero sobre el veterinario.** El veterinario ya no agrega clientes directamente: solicita acceso y el ganadero decide.
@@ -11919,7 +11990,41 @@ Las capturas de esta sección se tomaron en el emulador Medium_Phone_API_37.0 (A
   <p><i>Figura 4.2.3.6.12. Validación de la fecha del próximo control. Fuente: elaboración propia.</i></p>
 </div>
 
-**Defectos hallados al ejecutar los flujos.** Probar en el emulador, y no solo con pruebas automáticas, destapó defectos que se corrigieron con sus commits (sección 4.2.3.4): el botón Rechazar quedaba fuera de vista (717ebee), la tarjeta de un vínculo no aceptado mostraba los totales del ganadero (717ebee y e8a0516), una actividad nueva no aparecía arriba de la lista (16a5055), el botón flotante no tenía nombre accesible (569c975), los campos vacíos no viajaban en la petición (d50ccb7) y con texto al 200 % las etiquetas se partían a media palabra (4e347f2).
+**Aplicación Flutter (versión 1.1.0).** Las capturas siguientes se tomaron en el mismo emulador con la compilación de depuración de la aplicación Flutter, conectada al backend local (la del pago, al servicio publicado en Render con la clave de prueba de Stripe). Verifican con el servidor lo que las pruebas automáticas solo comprueban con datos simulados.
+
+**Trabajo sin conexión.** Con el modo avión activado se registró un animal: la aplicación lo guardó en el dispositivo, mostró «1 cambio esperando sincronizar» y lo agregó a la lista. Al recuperar la conexión el servidor recibió un solo animal. También se comprobó que, con la aplicación en segundo plano y su proceso terminado, el trabajo de WorkManager envió el registro al recuperar la red sin abrir la aplicación; el servidor lo recibió una sola vez en menos de 10 segundos.
+
+<div align="center">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-13-flutter-animales.png" alt="Pestaña Animales de Flutter con las pestañas Activos y Archivados, la búsqueda, los filtros y la lista de animales con su estado" width="300"> <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-14-flutter-sin-conexion.png" alt="Pestaña Animales con el modo avión activado, la barra «1 change waiting to sync» y el aviso «Saved on this device. It will be sent when you are back online»" width="300">
+  <p><i>Figuras 4.2.3.6.13 y 4.2.3.6.14. Lista de animales de Flutter y alta sin conexión con el aviso del cambio pendiente. La interfaz está en inglés porque es el idioma predeterminado; el español se elige en la pestaña Más. Fuente: elaboración propia.</i></p>
+</div>
+
+**Conflicto de edición.** Con el formulario de edición abierto, el registro se cambió en el servidor (versión 2, peso 410); al guardar, el servidor respondió 412 y el diálogo mostró el campo que difiere (tuyo 395,5 y servidor 410,0). Con «Conservar mis cambios» el servidor quedó con el peso 395,5 y la versión 3.
+
+<div align="center">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-15-flutter-conflicto.png" alt="Diálogo «This item changed somewhere else» sobre el formulario Edit animal, con el campo Weight, Yours: 395.5 y Server: 410.0, y los botones Cancel, Use the server's version y Keep mine" width="300"> <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-16-flutter-veterinario-inicio.png" alt="Inicio del veterinario con el saludo, los botones Request access y Review records y los contadores de clientes, animales que requieren atención, registros clínicos y seguimientos pendientes" width="300">
+  <p><i>Figuras 4.2.3.6.15 y 4.2.3.6.16. Conflicto de edición en Flutter e inicio del veterinario con los datos de demostración. Fuente: elaboración propia.</i></p>
+</div>
+
+**Recordatorios.** Se creó una actividad para el 2026-12-01 y se comprobó con el servicio de alarmas de Android que existe una alarma a las 08:00 de ese día; al completar la actividad la alarma desapareció. La notificación mostrada a las 08:00 no se verificó.
+
+**Escáner y letra grande.** El escáner abrió la cámara virtual del emulador, y el código EQU-005 escrito a mano encontró al animal desde la caché local. Con la letra del sistema al 200 % se recorrieron Más, Finanzas, Analíticas, Suscripciones e IoT sin que el texto se desbordara.
+
+<div align="center">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-17-flutter-escaner.png" alt="Pantalla Scan animal tag con «Animal found», el animal encontrado, el botón Open record y el campo para escribir el código" width="300"> <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-18-flutter-texto-200.png" alt="Pestaña Más con la letra del sistema al 200 %, con el selector de idioma bajo su título y las entradas sin texto cortado" width="300">
+  <p><i>Figuras 4.2.3.6.17 y 4.2.3.6.18. Escáner de etiquetas y pestaña Más con el texto al 200 %. Fuente: elaboración propia.</i></p>
+</div>
+
+**Pago con Stripe.** Con la aplicación conectada al servicio publicado, el plan Ganadero Básico abrió la página de Stripe en modo de prueba dentro de un Custom Tab. La flecha de volver de Stripe regresó a la aplicación por anitec://subscriptions/cancel y mostró «Payment cancelled». Después se pagó con la tarjeta de prueba de Stripe: la aplicación recibió anitec://subscriptions/success, confirmó el pago con el backend y mostró «Payment confirmed», el plan Ganadero Básico quedó activo y el pago figura en el historial. Un identificador de sesión mal formado se rechaza en el teléfono sin llamar al servidor, y uno inexistente hace que el servicio responda con un error del servidor, que la aplicación presenta con la opción de reintentar.
+
+<div align="center">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-19-flutter-stripe-checkout.png" alt="Página de pago de Stripe en modo Sandbox: Subscribe to Ganadero Basico, PEN 49.00 per month, con los campos de contacto y de tarjeta" width="300"> <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-20-flutter-pago-confirmado.png" alt="Pantalla Subscription con «Payment confirmed» y «Your Ganadero Basico plan is now active» y el botón Back to subscriptions" width="300"> <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-6-21-flutter-plan-activo.png" alt="Pantalla Subscriptions con el plan actual Ganadero Basico activo, los planes disponibles y el historial con el pago de S/ 49.00" width="300">
+  <p><i>Figuras 4.2.3.6.19 a 4.2.3.6.21. Pago en modo de prueba de Stripe, confirmación en la aplicación y plan activo con su pago en el historial. Fuente: elaboración propia.</i></p>
+</div>
+
+**Actualización sobre la versión 1.0.0.** Se instaló la 1.0.0 firmada, se inició sesión contra el servicio publicado y se instaló encima la 1.1.0 (versionCode 2, misma firma): la sesión se conservó y los 57 animales se cargaron en la nueva base local.
+
+**Defectos hallados al ejecutar los flujos.** Probar en el emulador, y no solo con pruebas automáticas, destapó defectos que se corrigieron con sus commits (sección 4.2.3.4): el botón Rechazar quedaba fuera de vista (717ebee), la tarjeta de un vínculo no aceptado mostraba los totales del ganadero (717ebee y e8a0516), una actividad nueva no aparecía arriba de la lista (16a5055), el botón flotante no tenía nombre accesible (569c975), los campos vacíos no viajaban en la petición (d50ccb7) y con texto al 200 % las etiquetas se partían a media palabra (4e347f2). En Flutter, las pruebas y la ejecución en el emulador destaparon cuatro defectos más, corregidos en 6d76a7f y 6c2514b: el verde de los textos pequeños solo alcanzaba un contraste de 3,5:1 sobre el fondo crema, el selector de idioma ocupaba toda la fila con el texto al 200 %, la casilla de aceptar los términos no tenía nombre accesible y, al actualizar sobre la 1.0.0, la aplicación y el trabajo en segundo plano abrían a la vez la base SQLite y la primera carga se quedaba en «database is locked».
 
 <a id="toc-4-2-3-7-services-documentation-evidence-for-sprint-review"></a>
 
@@ -11965,7 +12070,7 @@ Hasta la fecha, los cambios del Sprint 3 se construyeron y se verificaron en el 
 | Landing Page | GitHub Pages | Sin cambios en este sprint. | Sin cambios | <https://adm-1acc0238-2620-13975-grupo01.github.io/anitec-landing-page/> | Publicada (sin cambios) |
 | Web Services | Render | Pendiente: integrar la rama feature/TS-007-idempotent-sync en main y redesplegar. Las migraciones AddVeterinarianLinkClosedAt, AddIdempotencyRecords y AddRecordVersions se aplican al iniciar el servicio. | Rama feature/TS-007-idempotent-sync, último commit e8a0516 | API: <https://anitec-backend-android.onrender.com>. Swagger: <https://anitec-backend-android.onrender.com/swagger/index.html> | Pendiente de redespliegue |
 | Android | Firebase App Distribution | Pendiente: compilar el APK release firmado con las versiones de Room 8 y 9 y distribuirlo al grupo «Equipo AniTec». La actualización sobre una versión anterior usa migraciones de Room y no la migración destructiva, para conservar las operaciones pendientes de la cola. | Rama feature/TS-007-US-020-android-sync-and-consent, último commit cc7ff0b | Sin nueva versión publicada; sigue la versión 0.2.0 del Sprint 2 | Pendiente |
-| Flutter | Firebase App Distribution | Sin cambios en este sprint hasta la fecha. | Versión 1.0.0+1 | Versión 1.0.0 (1) del Sprint 2 | Publicada (sin cambios) |
+| Flutter | Firebase App Distribution | Compilado el APK release 1.1.0+2 con la misma clave de firma de la 1.0.0 (versionCode 2) y comprobada su instalación sobre la 1.0.0 en el emulador, con la sesión conservada. Pendiente subirlo a App Distribution y distribuirlo al grupo «Equipo AniTec». | Versión 1.1.0+2, rama feature/TS-006-flutter-foundation, último commit 47a1ed9 | Sin nueva versión publicada; sigue la versión 1.0.0 (1) del Sprint 2 | Pendiente de subir |
 
 **Pasos previstos para el despliegue (Web Services):**
 
@@ -11974,7 +12079,7 @@ Hasta la fecha, los cambios del Sprint 3 se construyeron y se verificaron en el 
 3. Verificar el servicio publicado con el flujo de consentimiento (solicitud de un veterinario y respuesta del ganadero), una repetición con la misma Idempotency-Key y una edición con If-Match desfasado.
 4. Capturar en el Swagger publicado los endpoints de la sección 4.2.3.7.
 
-**Pasos previstos para las aplicaciones móviles:** incrementar la versión de Android, generar el APK release con ./gradlew assembleRelease, subirlo a App Distribution y confirmar con el grupo «Equipo AniTec» que la actualización conserva la sesión y la cola de operaciones. La aplicación Flutter se distribuirá de nuevo cuando incorpore los cambios pendientes del sprint.
+**Pasos previstos para las aplicaciones móviles:** incrementar la versión de Android, generar el APK release con ./gradlew assembleRelease, subirlo a App Distribution y confirmar con el grupo «Equipo AniTec» que la actualización conserva la sesión y la cola de operaciones. La aplicación Flutter 1.1.0+2 ya está compilada y firmada; falta subirla a App Distribution y confirmar con el grupo «Equipo AniTec» que la actualización conserva la sesión.
 
 <a id="toc-4-2-3-9-team-collaboration-insights-during-sprint"></a>
 
@@ -11988,7 +12093,7 @@ Esta sección interpreta la participación del equipo a partir de las tareas del
 - Android: <https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>
 - Flutter: <https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>
 
-Los commits del sprint registrados hasta la fecha son 7 en el backend y 15 en Android, todos en ramas de trabajo con el formato Conventional Commits y con las historias o tareas técnicas relacionadas en el mensaje. No hay commits del sprint en Flutter.
+Los commits del sprint registrados hasta la fecha son 7 en el backend, 15 en Android y 44 en Flutter (sin contar las cinco fusiones de los módulos), todos en ramas de trabajo con el formato Conventional Commits y con las historias o tareas técnicas relacionadas en el mensaje.
 
 | Integrante | Productos / aspectos | Contribución en el sprint | Evidencia | Reflexión |
 |---|---|---|---|---|
