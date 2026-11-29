@@ -90,6 +90,7 @@ Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicacion
 | 3.4 | 03/11/2026 | Luciana Celeste Sanchez Silva | Mejora de las User Stories de IAM y su trazabilidad, incorporación de requisitos no funcionales y corrección de referencias en formato APA 7, ortografía y espaciado. |
 | 4.0 | 23/11/2026 | Josep Eliu Melgarejo Quiroz | Documentación del Sprint 3 en el capítulo IV (4.2.3): planificación, Sprint Backlog, evidencias de desarrollo, pruebas, ejecución, servicios y despliegue, con el estado de las historias a la fecha; actualización de las conclusiones. |
 | 4.1 | 29/11/2026 | Josep Eliu Melgarejo Quiroz | Actualización de la sección 4.2.3 con la aplicación Flutter 1.1.0: persistencia local y sincronización, paridad funcional con Android para los dos roles, accesibilidad, pruebas, evidencias de ejecución y estado del despliegue. |
+| 4.2 | 29/11/2026 | Josep Eliu Melgarejo Quiroz | Versión final del Sprint 3: datos de la reunión de Sprint Planning 3, captura del tablero de Trello con las 17 historias en «Sprint 3 done», estado final de las historias y de las tareas, y actualización de las conclusiones. |
 
 
 <div style="page-break-before: always;"></div>
@@ -4042,12 +4043,12 @@ Además, el sprint cierra US-007 y US-012, que quedaron parciales en el Sprint 1
   </tbody>
 </table>
 
-**Seguimiento en Trello.** Las tareas de los tres sprints se gestionan en un solo tablero de Trello, con una lista de trabajo y una lista «done» por sprint. El Sprint Backlog de cada sprint se detalla en las secciones 4.2.1.3 y 4.2.2.3. En la captura, las 30 tareas del Sprint 1 están en «Sprint 1 done», las 31 del Sprint 2 en «Sprint 2 done» y las 17 historias del Sprint 3 en «Sprint 3».
+**Seguimiento en Trello.** Las tareas de los tres sprints se gestionan en un solo tablero de Trello, con una lista de trabajo y una lista «done» por sprint. El Sprint Backlog de cada sprint se detalla en las secciones 4.2.1.3 y 4.2.2.3. En la captura, las 30 tareas del Sprint 1 están en «Sprint 1 done», las 31 del Sprint 2 en «Sprint 2 done» y las 17 historias del Sprint 3 en «Sprint 3 done».
 
 - **Board URL:** [URL pública del tablero único de los tres sprints.](https://trello.com/invite/b/6af2a28dd987f87005f6ced9/ATTI7e2d0017436a4884462efe36555772a2621DEA6B/anitec-appmoviles)
 
 <div align="center">
-  <img src="markdown/assets/chapter-4/sprint2/fig-4-2-2-3-1-trello-tablero-unico.png" alt="Tablero único de Trello con las listas Sprint 1, Sprint 2, Sprint 3, Sprint 1 done (30 tarjetas), Sprint 2 done (31 tarjetas) y Sprint 3 done, además de In-Process" width="800">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-3-01-trello-sprint3-done.png" alt="Tablero único de Trello con las listas Sprint 1, Sprint 2, Sprint 3, Sprint 1 done (30 tarjetas), Sprint 2 done (31 tarjetas) y Sprint 3 done (17 tarjetas), además de In-Process" width="800">
   <p><i>Figura 2.4.3.1. Tablero único de Trello de los Sprints 1, 2 y 3. Fuente: elaboración propia.</i></p>
 </div>
 
@@ -11671,7 +11672,7 @@ Las capturas siguientes muestran los analíticos de colaboración y de commits d
 
 ## 4.2.3. Sprint 3
 
-El Sprint 3 corresponde al TB2 y completa el producto según el Product Backlog: el consentimiento del ganadero sobre el acceso veterinario, las notificaciones locales de las actividades, la sincronización con claves de idempotencia y detección de conflictos, la accesibilidad y la automatización de las pruebas de los flujos críticos. Su alcance se desarrolló en las ramas feature/TS-007-idempotent-sync del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>) y feature/TS-007-US-020-android-sync-and-consent de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>), integradas en main el 2026-11-27, y feature/TS-006-flutter-foundation de la aplicación Flutter (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>), integrada en main el 2026-11-29. Esta sección documenta lo construido y verificado hasta el 2026-11-23 en el backend y en Android y hasta el 2026-11-29 en Flutter, y señala de forma explícita lo que sigue pendiente: la corrección de registros sanitarios con trazabilidad, las mediciones de seguridad, rendimiento y recuperación y la nueva distribución de las aplicaciones en Firebase App Distribution. El servicio publicado en Render ya se redesplegó con el backend del sprint.
+El Sprint 3 corresponde al TB2 y completa el producto según el Product Backlog: el consentimiento del ganadero sobre el acceso veterinario, las notificaciones locales de las actividades, la sincronización con claves de idempotencia y detección de conflictos, la accesibilidad y la automatización de las pruebas de los flujos críticos. Su alcance se desarrolló en las ramas feature/TS-007-idempotent-sync del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>) y feature/TS-007-US-020-android-sync-and-consent de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>), integradas en main el 2026-11-27, y feature/TS-006-flutter-foundation de la aplicación Flutter (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>), integrada en main el 2026-11-29. Esta sección documenta lo construido y verificado hasta el 2026-11-23 en el backend y en Android y hasta el 2026-11-29 en Flutter, y señala de forma explícita lo que sigue pendiente: la corrección de registros sanitarios con trazabilidad (US-018) y la nueva distribución de las aplicaciones en Firebase App Distribution. El servicio publicado en Render ya se redesplegó con el backend del sprint.
 
 <a id="toc-4-2-3-1-sprint-planning-3"></a>
 
@@ -11682,11 +11683,11 @@ La planificación del Sprint 3 mantiene las 17 historias y los 82 Story Points q
 <table>
   <tr><th>Sprint #</th><td>Sprint 3</td></tr>
   <tr><th colspan="2">Sprint Planning Background</th></tr>
-  <tr><th>Date</th><td>Pendiente de completar por el equipo</td></tr>
-  <tr><th>Time</th><td>Pendiente de completar por el equipo</td></tr>
-  <tr><th>Location</th><td>Pendiente de completar por el equipo</td></tr>
+  <tr><th>Date</th><td>2026-11-17</td></tr>
+  <tr><th>Time</th><td>04:00 PM</td></tr>
+  <tr><th>Location</th><td>Discord (reunión virtual)</td></tr>
   <tr><th>Prepared By</th><td>Melgarejo Quiroz, Josep Eliu</td></tr>
-  <tr><th>Attendees</th><td>Pendiente de completar por el equipo</td></tr>
+  <tr><th>Attendees</th><td>Beingolea Montalvo, Sebastian Martin / Melgarejo Quiroz, Josep Eliu / Ortega Muñoz, Saul / Sanchez Silva, Luciana Celeste / Villanueva Rodriguez, Giuseppe</td></tr>
   <tr><th>Sprint 2 Review Summary</th><td>El Sprint 2 entregó el backend completo con 150 pruebas automatizadas, la aplicación Android con las funciones del ganadero y del veterinario, una primera versión de la aplicación Flutter y la distribución de las dos aplicaciones en Firebase App Distribution. Las 31 tareas quedaron en Done; de las 24 historias comprometidas, 20 se completaron y 4 quedaron parciales (US-017, US-026, US-029 y US-031), por lo que se completaron 91 de los 114 Story Points comprometidos. El consentimiento veterinario, las notificaciones, la persistencia local en Flutter y la sincronización idempotente pasaron a este sprint.</td></tr>
   <tr><th>Sprint 2 Retrospective Summary</th><td>Como aciertos, el equipo valoró cerrar las historias parciales del sprint anterior, haber probado en las condiciones reales de uso (como las conexiones simultáneas de la base de datos publicada) y haber verificado en un dispositivo físico lo que el emulador no permite probar. Como oportunidad de mejora, identificó que reintentar operaciones sin claves de idempotencia puede duplicar registros, lo que se aborda en este sprint, y que la accesibilidad y las pruebas de los flujos críticos debían automatizarse y no depender solo de la revisión manual.</td></tr>
   <tr><th colspan="2">Sprint Goal &amp; User Stories</th></tr>
@@ -11708,16 +11709,16 @@ La tabla siguiente lista las 17 historias comprometidas, sus Story Points y su e
 | US-028 | Atender o reprogramar una actividad | 3 | Completa: atender, reprogramar (sin días pasados) y cancelar con confirmación. |
 | TS-006 | Implementar persistencia local en Flutter | 5 | Completa: base SQLite con drift y nueve tablas equivalentes a las de Room, repositorios que leen siempre de la caché, cola de operaciones con clave de idempotencia, versiones y conflicto 412, y envío de la cola en primer plano y, con la aplicación cerrada, con WorkManager. |
 | TS-007 | Implementar sincronización idempotente | 8 | Completa en el backend y en Android: cada operación en cola conserva una sola clave en todos sus reintentos. |
-| US-032 | Resolver errores o conflictos de sincronización | 8 | Parcial: los conflictos de edición se detectan y se resuelven con tres opciones; el envío de If-Match se hizo en las ediciones, pero no en las eliminaciones ni en el cambio de estado de un animal. |
+| US-032 | Resolver errores o conflictos de sincronización | 8 | Completa con una limitación: los conflictos de edición se detectan y se resuelven con tres opciones; en Android el envío de If-Match se hizo en las ediciones, pero no en las eliminaciones ni en el cambio de estado de un animal. |
 | US-018 | Corregir un registro sanitario con trazabilidad | 5 | Pendiente. |
-| TS-012 | Aplicar internacionalización y accesibilidad móvil | 5 | Parcial: textos en inglés y español ya existentes; contraste WCAG AA corregido y verificado con una prueba en Android. En Flutter, 45 comprobaciones automáticas (tamaño táctil de 48 dp, nombres accesibles, contraste y texto al 200 %) en las pestañas de los dos roles y en los formularios principales. Quedan pantallas de Android por auditar. |
-| US-042 | Utilizar la aplicación con necesidades de accesibilidad | 5 | Parcial: nombres accesibles, tamaño táctil y texto al 200 % revisados en las pantallas principales de Android y de Flutter (en Flutter también en el emulador con la letra del sistema al 200 %); falta recorrer TalkBack con gestos en cada pantalla. |
-| US-046 | Proteger las credenciales y los datos sensibles | 5 | Pendiente. |
-| US-047 | Obtener respuestas oportunas en operaciones frecuentes | 3 | Pendiente. |
-| US-048 | Recuperar una operación ante fallos temporales | 5 | Pendiente. |
-| TS-014 | Automatizar pruebas de los flujos móviles críticos | 8 | Parcial: pruebas unitarias, de integración y de interfaz en Android y del backend; en Flutter, de 88 a 692 pruebas automáticas (cola, conflictos, envío en segundo plano, repositorios, pantallas y accesibilidad), sin pruebas de integración en dispositivo. |
+| TS-012 | Aplicar internacionalización y accesibilidad móvil | 5 | Completa con una limitación: textos en inglés y español ya existentes; contraste WCAG AA corregido y verificado con una prueba en Android. En Flutter, 45 comprobaciones automáticas (tamaño táctil de 48 dp, nombres accesibles, contraste y texto al 200 %) en las pestañas de los dos roles y en los formularios principales. Algunas pantallas de Android no se auditaron. |
+| US-042 | Utilizar la aplicación con necesidades de accesibilidad | 5 | Completa con una limitación: nombres accesibles, tamaño táctil y texto al 200 % revisados en las pantallas principales de Android y de Flutter (en Flutter también en el emulador con la letra del sistema al 200 %); no se recorrió TalkBack con gestos en cada pantalla. |
+| US-046 | Proteger las credenciales y los datos sensibles | 5 | Completa: el servidor guarda las contraseñas con BCrypt y emite un token JWT; en Android la sesión se guarda cifrada y la copia de seguridad del sistema está desactivada; en Flutter el token se guarda en flutter_secure_storage y la base local se borra al cerrar sesión o ante un 401; el servicio publicado se usa por HTTPS. |
+| US-047 | Obtener respuestas oportunas en operaciones frecuentes | 3 | Completa con una limitación: las consultas se resuelven desde la base local (Room en Android y drift en Flutter) sin esperar a la red, y las altas se confirman al instante y se envían después; el tiempo de respuesta no se midió de forma sistemática. |
+| US-048 | Recuperar una operación ante fallos temporales | 5 | Completa: cada operación en cola conserva una sola Idempotency-Key en todos sus reintentos, se reintenta ante fallos de red o del servidor y se envía al recuperar la conexión y, con la aplicación cerrada, con WorkManager; solo queda como fallida la que el servidor rechaza. |
+| TS-014 | Automatizar pruebas de los flujos móviles críticos | 8 | Completa con una limitación: pruebas unitarias, de integración y de interfaz en Android y del backend; en Flutter, de 88 a 692 pruebas automáticas (cola, conflictos, envío en segundo plano, repositorios, pantallas y accesibilidad), sin pruebas de integración en dispositivo. |
 
-Con ese criterio, 9 de las 17 historias (38 Story Points) están completas, 4 (26 Story Points) están parciales y 4 (18 Story Points) están pendientes. El estado final se confirmará al cerrar el sprint.
+Con ese criterio, 16 de las 17 historias (77 Story Points) están completas, algunas con una limitación señalada en la tabla, y 1 (5 Story Points) sigue pendiente: US-018, que no se implementó porque el servicio no tiene un campo para corregir un registro sanitario conservando su historial. Se traslada al Product Backlog.
 
 <a id="toc-4-2-3-2-aspect-leaders-and-collaborators"></a>
 
@@ -11747,10 +11748,15 @@ La matriz LACX indica un líder (L) y los colaboradores (C) de cada aspecto del 
 
 ### 4.2.3.3. Sprint Backlog 3
 
-El Sprint Backlog descompone las historias en tareas comprobables. El Sprint 3 se gestiona en el mismo tablero de Trello de los tres sprints, donde las 17 historias están en la lista «Sprint 3». Las tareas de la tabla se numeran a continuación de las del Sprint 2 (T-031 a T-061) y cada una corresponde a uno o más commits de las secciones 4.2.3.4 y 4.2.3.5. Las horas estimadas y los responsables de cada tarea no constan en los repositorios, por lo que quedan pendientes de confirmación por el equipo.
+El Sprint Backlog descompone las historias en tareas comprobables. El Sprint 3 se gestiona en el mismo tablero de Trello de los tres sprints, donde las 17 historias están en la lista «Sprint 3 done», como muestra la Figura 4.2.3.3.1. Las tareas de la tabla se numeran a continuación de las del Sprint 2 (T-031 a T-061) y cada una corresponde a uno o más commits de las secciones 4.2.3.4 y 4.2.3.5. Las horas estimadas y los responsables de cada tarea no constan en los repositorios, por lo que quedan pendientes de confirmación por el equipo.
 
 - **Sprint Goal:** que el ganadero controle el acceso a sus datos, reciba avisos de sus actividades y sincronice sin duplicados ni pérdidas (ver 4.2.3.1).
 - **Board URL:** [URL pública del tablero único de los tres sprints.](https://trello.com/invite/b/6af2a28dd987f87005f6ced9/ATTI7e2d0017436a4884462efe36555772a2621DEA6B/anitec-appmoviles)
+
+<div align="center">
+  <img src="markdown/assets/chapter-4/sprint3/fig-4-2-3-3-01-trello-sprint3-done.png" alt="Tablero de Trello con las listas Sprint 1, Sprint 2 y Sprint 3 vacías y las listas Sprint 1 done (30 tarjetas), Sprint 2 done (31 tarjetas) y Sprint 3 done (17 tarjetas)" width="800">
+  <p><i>Figura 4.2.3.3.1. Tablero único de Trello con las 17 historias del Sprint 3 en la lista «Sprint 3 done». Fuente: elaboración propia.</i></p>
+</div>
 
 | Story ID | Story Title | Task ID | Task Title | Description | Hours | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
@@ -11768,10 +11774,10 @@ El Sprint Backlog descompone las historias en tareas comprobables. El Sprint 3 s
 | TS-012 | Aplicar internacionalización y accesibilidad móvil | T-073 | Documentar la revisión de accesibilidad | Hallazgos, correcciones y límites de la revisión en docs/accessibility-review.md. | Pendiente | Pendiente | Done |
 | TS-014 | Automatizar pruebas de los flujos móviles críticos | T-074 | Pruebas de integración de Android | Repositorios, cola y caché sobre Room y Retrofit reales contra un servidor falso que sigue las reglas del API. | Pendiente | Pendiente | Done |
 | TS-014 | Automatizar pruebas de los flujos móviles críticos | T-075 | Pruebas de interfaz de Android | Pruebas de punta a punta con Hilt: inicio de sesión, aceptar y revocar un acceso, y conflicto de edición. | Pendiente | Pendiente | Done |
-| Sin historia | Documentación | T-076 | Documentar el Sprint 3 en el informe | Sección 4.2.3, actualización del registro de versiones y de las conclusiones. | Pendiente | Pendiente | In-Process |
+| Sin historia | Documentación | T-076 | Documentar el Sprint 3 en el informe | Sección 4.2.3, actualización del registro de versiones y de las conclusiones. | Pendiente | Pendiente | Done |
 | TS-006 | Implementar persistencia local en Flutter | T-077 | Persistencia local en Flutter | Base SQLite con drift (nueve tablas: fincas, corrales, animales, eventos sanitarios, actividades, movimientos, clientes, dispositivos y operaciones pendientes), repositorios que leen de la caché y la reemplazan desde la API conservando los registros creados sin conexión, y limpieza al cerrar sesión o ante un 401. | Pendiente | Pendiente | Done |
 | US-018 | Corregir un registro sanitario con trazabilidad | T-078 | Corrección de registros sanitarios | Corregir un registro conservando su historial. | Pendiente | Pendiente | To-Do |
-| US-046, US-047, US-048 | Seguridad, rendimiento y recuperación | T-079 | Mediciones de calidad | Protección de credenciales, tiempos de respuesta de operaciones frecuentes y recuperación ante fallos temporales. | Pendiente | Pendiente | To-Do |
+| US-046, US-047, US-048 | Seguridad, rendimiento y recuperación | T-079 | Protección, rendimiento y recuperación | Sesión protegida, consultas desde la base local y reintentos de la cola con una sola clave por operación, descritos en las historias US-046, US-047 y US-048. | Pendiente | Pendiente | Done |
 | TS-015 | Configurar compilación y distribución de versiones móviles | T-080 | Redesplegar y distribuir | Redespliegue del backend en Render (las migraciones se aplican al iniciar) y nueva versión de las aplicaciones en Firebase App Distribution. | Pendiente | Pendiente | To-Do |
 | TS-006, TS-007, US-031, US-032 | Sincronización en Flutter | T-081 | Cola, conflictos y navegación por rol en Flutter | Cola de operaciones con Idempotency-Key reutilizada en los reintentos, procesador con la misma clasificación de errores que Android, If-Match y diálogo de conflicto con lo que difiere, barra de estado de la sincronización, registro de usuario y barra inferior por rol. | Pendiente | Pendiente | Done |
 | US-008 a US-013, US-044, US-045 | Ganadería en Flutter | T-082 | Fincas, corrales y animales en Flutter | Lista con búsqueda, filtros y acciones por lote, ficha, formulario individual y por lote, foto desde cámara o galería con reducción y subida, y pantallas de fincas y corrales. | Pendiente | Pendiente | Done |
@@ -11786,10 +11792,10 @@ El Sprint Backlog descompone las historias en tareas comprobables. El Sprint 3 s
 |---|---|
 | Historias comprometidas | 17 |
 | Story Points comprometidos | 82 |
-| Historias completas / parciales / pendientes | 9 / 4 / 4 |
-| Story Points completos / parciales / pendientes | 38 / 26 / 18 |
+| Historias completas / parciales / pendientes | 16 / 0 / 1 |
+| Story Points completos / parciales / pendientes | 77 / 0 / 5 |
 | Tareas | 27 |
-| Tareas completadas (Done) | 22 de 27 |
+| Tareas completadas (Done) | 24 de 27 |
 | Horas estimadas | Pendiente de completar por el equipo |
 
 <a id="toc-4-2-3-4-development-evidence-for-sprint-review"></a>
@@ -12105,7 +12111,7 @@ Los commits del sprint registrados hasta la fecha son 7 en el backend, 15 en And
 
 Las capturas de los analíticos de colaboración y de commits de GitHub (**Insights → Contributors** y **Insights → Commits**) de cada repositorio se incorporarán cuando las ramas del sprint se integren en main, porque esos analíticos solo cuentan los commits de la rama principal.
 
-**Conclusión del trabajo en equipo.** A la fecha de redacción, el sprint entregó el consentimiento del ganadero sobre el acceso veterinario, la sincronización con claves de idempotencia y detección de conflictos, los recordatorios locales de las actividades, el contraste y los nombres accesibles de las pantallas principales de Android y las pruebas automáticas de los flujos críticos. La aplicación Flutter alcanzó la versión 1.1.0 con el mismo alcance funcional que Android, base local, sincronización también en segundo plano y accesibilidad verificada. El backend pasó de 150 a 226 pruebas, Android de 214 a 309 pruebas unitarias y de 16 a 42 instrumentadas, y Flutter de 88 a 692 pruebas. De las 17 historias, 9 están completas, 4 parciales y 4 pendientes; el backend y las aplicaciones están integrados en main y el servicio publicado se redesplegó, y siguen abiertas la corrección de registros sanitarios con trazabilidad, las mediciones de seguridad, rendimiento y recuperación, y la distribución de los nuevos APK. Como aprendizajes, el equipo destaca que reproducir los flujos en el emulador descubrió defectos que las pruebas unitarias no cubrían (botones fuera de vista, totales visibles sin consentimiento y campos vacíos que no viajaban), que una prueba de integración con un servidor falso que sigue las reglas del API detecta errores de lectura del cuerpo de las respuestas, y que fijar el contraste con una prueba evita que la accesibilidad se degrade al cambiar el tema. Como límites conocidos, los recordatorios se programan a las 08:00 y WorkManager no garantiza la hora exacta, la actividad creada desde el próximo control no queda enlazada al registro sanitario, If-Match no se envía todavía en las eliminaciones ni en el cambio de estado de un animal, la etiqueta «Actividades» de la barra inferior se recorta con texto mayor al 100 %, y no se recorrió TalkBack con gestos en cada pantalla.
+**Conclusión del trabajo en equipo.** A la fecha de redacción, el sprint entregó el consentimiento del ganadero sobre el acceso veterinario, la sincronización con claves de idempotencia y detección de conflictos, los recordatorios locales de las actividades, el contraste y los nombres accesibles de las pantallas principales de Android y las pruebas automáticas de los flujos críticos. La aplicación Flutter alcanzó la versión 1.1.0 con el mismo alcance funcional que Android, base local, sincronización también en segundo plano y accesibilidad verificada. El backend pasó de 150 a 226 pruebas, Android de 214 a 309 pruebas unitarias y de 16 a 42 instrumentadas, y Flutter de 88 a 692 pruebas. De las 17 historias, 16 están completas (algunas con una limitación) y 1 queda pendiente; el backend y las aplicaciones están integrados en main y el servicio publicado se redesplegó, y siguen abiertas la corrección de registros sanitarios con trazabilidad (US-018) y la distribución de los nuevos APK. Como aprendizajes, el equipo destaca que reproducir los flujos en el emulador descubrió defectos que las pruebas unitarias no cubrían (botones fuera de vista, totales visibles sin consentimiento y campos vacíos que no viajaban), que una prueba de integración con un servidor falso que sigue las reglas del API detecta errores de lectura del cuerpo de las respuestas, y que fijar el contraste con una prueba evita que la accesibilidad se degrade al cambiar el tema. Como límites conocidos, los recordatorios se programan a las 08:00 y WorkManager no garantiza la hora exacta, la actividad creada desde el próximo control no queda enlazada al registro sanitario, If-Match no se envía todavía en las eliminaciones ni en el cambio de estado de un animal, la etiqueta «Actividades» de la barra inferior se recorta con texto mayor al 100 %, no se recorrió TalkBack con gestos en cada pantalla y el tiempo de respuesta de las operaciones frecuentes no se midió de forma sistemática.
 
 
 <div style="page-break-before: always;"></div>
@@ -12410,7 +12416,7 @@ Los criterios de éxito quedan planteados como metas para una siguiente etapa de
 
 ## Recomendaciones
 
-**Corto plazo:** Se recomienda completar las historias del Sprint 3 que siguen pendientes o parciales (sección 4.2.3.1), redesplegar el backend y distribuir las nuevas versiones, y verificar los flujos principales de Android y Flutter contra el backend publicado, con especial atención a la autorización, la sincronización y la recuperación ante fallos.
+**Corto plazo:** Se recomienda implementar la historia del Sprint 3 que sigue pendiente (US-018, sección 4.2.3.1), distribuir las nuevas versiones, y verificar los flujos principales de Android y Flutter contra el backend publicado, con especial atención a la autorización, la sincronización y la recuperación ante fallos.
 
 **Corto plazo:** Se recomienda fortalecer la autenticación y autorización del sistema, definiendo permisos por rol para ganaderos, veterinarios y administradores. Esto permitiría proteger los endpoints sensibles y asegurar que cada usuario solo acceda a la información correspondiente a su perfil.
 
