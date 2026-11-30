@@ -1,5 +1,7 @@
 # Performance Report AV2
 
+<!-- Documentation marker: AV2 performance report. -->
+
 <table>
     <tr>
         <td colspan="8"><b>Participant Performance Report</b></td>
