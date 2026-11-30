@@ -12510,6 +12510,8 @@ El video About the Team presenta la participación de los integrantes del equipo
 
 # Bibliografía
 
+<!-- Documentation marker: bibliography section. -->
+
 <p style="margin-left:36px; text-indent:-36px;">AgriWebb. (s. f.-a). <em>AgriWebb mobile app</em>. Recuperado el 13 de septiembre de 2026, de https://www.agriwebb.com/mobile-app/</p>
 
 <p style="margin-left:36px; text-indent:-36px;">AgriWebb. (s. f.-b). <em>Pricing</em>. Recuperado el 13 de septiembre de 2026, de https://www.agriwebb.com/us/pricing/</p>
