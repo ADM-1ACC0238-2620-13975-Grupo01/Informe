@@ -2,6 +2,8 @@
 
 # 4.1. Software Configuration Management
 
+<!-- Documentation marker: software configuration management section. -->
+
 La gestión de configuración de AniTec define las herramientas, repositorios, convenciones y procesos de publicación que permiten trabajar sobre la Landing Page, la API REST y las aplicaciones móviles de manera consistente y trazable.
 
 <a id="toc-4-1-1-software-development-environment-configuration"></a>
