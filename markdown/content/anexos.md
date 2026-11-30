@@ -105,7 +105,7 @@ Ya están publicados el video de validación de la aplicación, el About the Pro
 
 ### Distribución de las aplicaciones (Firebase App Distribution)
 
-Vínculos de invitación del grupo «Equipo AniTec», que tiene acceso a las versiones 0.2.0, 0.3.0, 0.3.1 y 0.3.2 de la aplicación Android y a las versiones 1.0.0, 1.1.0 y 1.1.1 de la aplicación Flutter:
+Vínculos de invitación del grupo «Equipo AniTec», que tiene acceso a las versiones 0.2.0, 0.3.0, 0.3.1, 0.3.2 y 0.3.3 de la aplicación Android y a las versiones 1.0.0, 1.1.0 y 1.1.1 de la aplicación Flutter:
 
 - <https://appdistribution.firebase.dev/i/417dc4e6d8ae3e32>
 - <https://appdistribution.firebase.dev/i/862507cca1d4abc6>
