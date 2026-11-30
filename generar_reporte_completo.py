@@ -327,6 +327,6 @@ for ref in missing_files:
 print(f"Enlaces internos sin destino: {len(missing_internal)}")
 for ref in missing_internal:
     print(f"  Destino ausente: {ref}")
-# Cualquier problema termina con código 1 para que no pase desapercibido.
+# Exit with status code 1 when any validation check reports missing items.
 if missing_anchors or missing_resources or missing_files or missing_internal:
     raise SystemExit(1)
