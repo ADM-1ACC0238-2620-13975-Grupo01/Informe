@@ -536,3 +536,5 @@ MySQL mantiene la persistencia autoritativa. Room y SQLite contienen únicamente
   <p><i>Figura 2.6.8.6. Android Room Database Design de Subscription Management. Fuente: elaboración propia a partir del esquema SQL.</i></p>
 </div>
 
+
+<!-- Revision de contenido: 2-6-8-Bounded-Context-Subscription-Management; ronda 1. -->

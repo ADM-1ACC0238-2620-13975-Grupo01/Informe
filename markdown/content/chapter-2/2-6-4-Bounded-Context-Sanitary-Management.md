@@ -490,3 +490,5 @@ MySQL mantiene la persistencia autoritativa. Room y SQLite contienen únicamente
 </div>
 
 
+
+<!-- Revision de contenido: 2-6-4-Bounded-Context-Sanitary-Management; ronda 1. -->

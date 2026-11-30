@@ -506,3 +506,5 @@ La landing page se publica como contenido estático en GitHub Pages. La API ASP.
 </div>
 
 Las tres imágenes deben exportarse desde el mismo archivo DSL. Los nombres y rutas requeridos se detallan en [`codefordiagrams/README.md`](../../assets/codefordiagrams/README.md), de modo que al copiar los PNG exportados los placeholders del informe se resuelvan sin modificar nuevamente el contenido.
+
+<!-- Revision de contenido: 2-5-Strategic-Level-Domain-Driven-Design; ronda 1. -->

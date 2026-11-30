@@ -170,3 +170,5 @@ Las siguientes estrategias son preliminares y se derivan de los hallazgos del La
 | AgriWebb e iLivestock cuentan con integraciones avanzadas de hardware y EID. | Priorizar primero los problemas centrales del segmento y evaluar integraciones mediante aprendizaje técnico. | Desarrollar una Spike Story para la capacidad autónoma elegida y probar su utilidad antes de convertirla en una función permanente del producto. | Viabilidad técnica documentada, tasa de éxito en pruebas y beneficio percibido por los usuarios. |
 
 Las campañas de referidos, alianzas con asociaciones, participación en ferias y acercamiento a veterinarios podrán utilizarse como tácticas de adquisición cuando exista una versión Android demostrable. Cada actividad deberá registrar participantes, usuarios activados y continuidad de uso; la asistencia a una actividad, por sí sola, no demostrará adopción del producto.
+
+<!-- Revision de contenido: 2-1-competidores; ronda 1. -->

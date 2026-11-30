@@ -95,3 +95,5 @@ El ecosistema se complementará con la landing page existente, que comunicará l
     </td>
   </tr>
 </table>
+
+<!-- Revision de contenido: 1-1-startup-profile; ronda 1. -->

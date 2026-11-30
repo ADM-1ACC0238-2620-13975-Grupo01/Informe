@@ -463,3 +463,5 @@ MySQL mantiene la persistencia autoritativa. Room y SQLite contienen únicamente
   <img src="../../assets/codefordiagrams/2-6-2-Bounded-Context-Profile-Management/2-6-2-android-room-database-design.png" alt="Room Database Diagram de Profile Management" width="900">
   <p><i>Figura 2.6.2.6. Android Room Database Design de Profile Management. Fuente: elaboración propia a partir del esquema SQL.</i></p>
 </div>
+
+<!-- Revision de contenido: 2-6-2-Bounded-Context-Profile-Management; ronda 1. -->

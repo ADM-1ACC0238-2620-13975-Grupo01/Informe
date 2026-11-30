@@ -2391,3 +2391,5 @@ Además, el sprint cierra US-007 y US-012, que quedaron parciales en el Sprint 1
   <img src="../../assets/chapter-4/sprint3/fig-4-2-3-3-01-trello-sprint3-done.png" alt="Tablero único de Trello con las listas Sprint 1, Sprint 2, Sprint 3, Sprint 1 done (30 tarjetas), Sprint 2 done (31 tarjetas) y Sprint 3 done (17 tarjetas), además de In-Process" width="800">
   <p><i>Figura 2.4.3.1. Tablero único de Trello de los Sprints 1, 2 y 3. Fuente: elaboración propia.</i></p>
 </div>
+
+<!-- Revision de contenido: 2-4-Requirements-specification; ronda 1. -->
