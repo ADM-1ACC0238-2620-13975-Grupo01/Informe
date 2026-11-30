@@ -63,6 +63,7 @@ SECTIONS = [
 
 def numeric_key(label: str) -> str | None:
     """Devuelve el número de sección de un encabezado (por ejemplo "2.6.1") o None si no tiene."""
+    # Match a leading section number such as "2" or "2.6.1" followed by a dot, whitespace, or end of string.
     match = re.match(r"^(\d+(?:\.\d+)*)(?:\.)?(?:\s|$)", label)
     return match.group(1) if match else None
 
