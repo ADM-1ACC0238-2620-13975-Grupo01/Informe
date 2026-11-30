@@ -1,6 +1,6 @@
 # 2.1. Competidores
 
-<!-- Documentation marker: competitor analysis section. -->
+<!-- Revisar vigencia, fecha de consulta y fuente oficial de cada competidor antes de modificar la comparación. -->
 
 El análisis competitivo permite conocer cómo otras soluciones digitales atienden la gestión ganadera y qué aspectos debe validar AniTec para diferenciarse. Se seleccionaron tres competidores directos con productos móviles vigentes: Livestock Manager, AgriWebb e iLivestock. La comparación se concentra en las capacidades relevantes para la aplicación Android de AniTec y utiliza información publicada en los sitios oficiales de cada producto, consultada el 13 de septiembre de 2026 (AgriWebb, s. f.-a, s. f.-b; iLivestock, s. f.-a, s. f.-b; Livestock Manager, s. f.).
 
