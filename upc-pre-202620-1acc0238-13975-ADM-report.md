@@ -12161,6 +12161,8 @@ Los analíticos de colaboración y de commits de GitHub (**Insights → Contribu
 
 # 4.3. Validation Interviews
 
+<!-- Documentation marker: validation interviews section. -->
+
 <a id="toc-4-3-1-diseno-de-entrevistas"></a>
 
 ## 4.3.1. Diseño de Entrevistas
