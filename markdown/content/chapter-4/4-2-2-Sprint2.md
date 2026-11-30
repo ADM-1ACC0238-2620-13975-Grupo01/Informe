@@ -2,6 +2,8 @@
 
 ## 4.2.2. Sprint 2
 
+<!-- Documentation marker: Sprint 2 section. -->
+
 El Sprint 2 corresponde al AV2 y completa la base ejecutable del Sprint 1. Su alcance es el publicado en la rama `main` de los repositorios del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>), de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>) y de la aplicación Flutter (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>): el backend completo, que filtra la información por usuario, gestiona las suscripciones con Stripe y archiva animales; la aplicación Android con la vista del veterinario, las actividades, las finanzas, la analítica, los dispositivos IoT, el escáner de códigos QR, el trabajo sin conexión y las suscripciones; una primera versión de la aplicación Flutter con el inicio de sesión y el inicio del ganadero; y la distribución de las dos aplicaciones en Firebase App Distribution. El consentimiento del ganadero sobre el acceso veterinario, las notificaciones, la persistencia local en Flutter y la sincronización idempotente quedan para el Sprint 3.
 
 <a id="toc-4-2-2-1-sprint-planning-2"></a>
