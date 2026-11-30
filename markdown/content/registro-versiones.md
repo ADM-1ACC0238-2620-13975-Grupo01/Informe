@@ -27,3 +27,4 @@ Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicacion
 | 4.3 | 29/11/2026 | Josep Eliu Melgarejo Quiroz | Reparto de las tareas, las horas estimadas y la matriz LACX del Sprint 3, Team Collaboration Insights, y publicación de la versión 0.3.0 de Android y la 1.1.0 de Flutter en Firebase App Distribution. |
 | 4.4 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Corrección del cierre del escáner QR en Android y publicación de la versión 0.3.1 en Firebase App Distribution, con su evidencia. |
 | 4.5 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Texto de los términos de servicio sin la frase de borrador; publicación de Android 0.3.2 y Flutter 1.1.1 en Firebase App Distribution y nuevo enlace del video About the Product. |
+| 4.6 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Actualización del Student Outcome con las acciones y conclusiones del TB2 según las tareas del Sprint 3 del Product Backlog, y nuevo Performance Report del TB2. |
