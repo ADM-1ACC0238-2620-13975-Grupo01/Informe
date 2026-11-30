@@ -2294,7 +2294,7 @@ La distribución considera los hitos del curso:
 
 Además, el sprint cierra US-007 y US-012, que quedaron parciales en el Sprint 1 (el filtrado de los datos por usuario en el servidor y el archivado de animales). Sus Story Points ya se contaron en ese sprint.
 
-**Sprint 3 — TB2, semana 15 (17 historias, 82 Story Points).** Completa el producto según el backlog: añade el consentimiento del ganadero sobre el acceso veterinario, las notificaciones, la sincronización fiable y los requisitos de calidad. Su planificación se hará al iniciar el sprint; por ahora sus historias están en la lista Todo del tablero de Trello. Incluye:
+**Sprint 3 — TB2, semana 15 (17 historias, 82 Story Points).** Completa el producto según el backlog: añade el consentimiento del ganadero sobre el acceso veterinario, las notificaciones, la sincronización fiable y los requisitos de calidad. Sus historias se planificaron al iniciar el sprint (sección 4.2.3.1) y están en la lista «Sprint 3 done» del tablero de Trello. Incluye:
 
 - El consentimiento veterinario: recibir una solicitud de seguimiento, aceptarla o rechazarla y revocar el acceso (US-020, US-021 y US-022; 9 Story Points).
 - Las notificaciones móviles y las notificaciones de actividad (TS-009 y US-027; 10 Story Points).
