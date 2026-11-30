@@ -183,6 +183,7 @@ def rewrite_refs(contents: str, source: Path) -> str:
 
     def markdown_link(match: re.Match[str]) -> str:
         """Reescribe el destino de un enlace o imagen Markdown, usando <...> si contiene espacios."""
+        # Unpack the opening bracket/parenthesis prefix, raw target, and closing parenthesis.
         prefix, raw, suffix = match.groups()
         angled = raw.startswith("<") and raw.endswith(">")
         target = raw[1:-1] if angled else raw
