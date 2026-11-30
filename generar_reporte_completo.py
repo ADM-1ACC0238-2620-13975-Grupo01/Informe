@@ -99,6 +99,7 @@ numbered_entries = [numeric_key(label) for label, _ in toc_pairs if numeric_key(
 duplicate_numbers = sorted({number for number in numbered_entries if numbered_entries.count(number) > 1})
 if unexpected_toc_entries or duplicate_numbers:
     details = []
+    # Collect unnumbered table-of-contents entries when present.
     if unexpected_toc_entries:
         details.append("entradas sin numeración: " + ", ".join(unexpected_toc_entries))
     if duplicate_numbers:
