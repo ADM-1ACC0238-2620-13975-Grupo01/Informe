@@ -1,6 +1,6 @@
 # 1.1. Startup Profile
 
-<!-- Documentation marker: Startup Profile section. -->
+<!-- Mantener misión, visión y capacidades alineadas con el alcance móvil validado para AniTec. -->
 
 En esta sección se presenta la startup responsable de AniTec y a los integrantes del equipo que desarrollarán la solución durante el curso de Aplicaciones para Dispositivos Móviles.
 
