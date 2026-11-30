@@ -1,5 +1,7 @@
 # Project Report Collaboration Insights
 
+<!-- Documentation marker: team collaboration section. -->
+
 ## Repositorios del proyecto
 
 - Informe: https://github.com/ADM-1ACC0238-2620-13975-Grupo01/Informe
