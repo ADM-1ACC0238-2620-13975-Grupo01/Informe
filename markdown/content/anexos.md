@@ -97,7 +97,7 @@ Hasta el AV1 no se habían incorporado enlaces públicos de videos. Con el TB1 s
 Ya están publicados el video de validación de la aplicación, el About the Product y los videos de ejecución del Sprint 2; el video About the Team también está publicado.
 
 - **Validación de la aplicación (primera versión):** [Ver video de validación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQDiiPLM7lSIRq_AXq1quEsJAZQSdmpDRQIoMTHSdPOcd-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7F7dcc) (es el mismo video de la aplicación Android).
-- **About the Product (primera versión):** [Ver video About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQBcZwe2PKhdRbF-7-NW9NUXAY2QsIKGL7AR8OI2yNviFJ8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=DQ6rMa)
+- **About the Product (primera versión):** [Ver video About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQDxEQIrK7VjQ6ADwwizDom8AapVOmc-QxwDfjvwhwkt_lw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UzpMky)
 - **About the Team (primera versión):** [Ver video About the Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQBs8pOR_ON9R7t3I62NIdowAefCYvQ1QxYzdkCpkamyplY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=22j0OG) · [Ver en YouTube](https://youtu.be/H8bZXUCpMkE)
 - **Ejecución del Sprint 2 (Backend):** [Ver video de ejecución](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCERFJ0rj7SR6dhIdCez6aFAYny-M67fgmsw5IKjxa5TCY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=nWZUtK)
 - **Ejecución del Sprint 2 (aplicación Android):** [Ver video de ejecución](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQDiiPLM7lSIRq_AXq1quEsJAZQSdmpDRQIoMTHSdPOcd-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7F7dcc)
@@ -105,7 +105,7 @@ Ya están publicados el video de validación de la aplicación, el About the Pro
 
 ### Distribución de las aplicaciones (Firebase App Distribution)
 
-Vínculos de invitación del grupo «Equipo AniTec», que tiene acceso a las versiones 0.2.0, 0.3.0 y 0.3.1 de la aplicación Android y a las versiones 1.0.0 y 1.1.0 de la aplicación Flutter:
+Vínculos de invitación del grupo «Equipo AniTec», que tiene acceso a las versiones 0.2.0, 0.3.0, 0.3.1 y 0.3.2 de la aplicación Android y a las versiones 1.0.0, 1.1.0 y 1.1.1 de la aplicación Flutter:
 
 - <https://appdistribution.firebase.dev/i/417dc4e6d8ae3e32>
 - <https://appdistribution.firebase.dev/i/862507cca1d4abc6>
