@@ -1,5 +1,7 @@
 # Performance Report TB2
 
+<!-- Documentation marker: TB2 performance report. -->
+
 <table>
     <tr>
         <td colspan="8"><b>Participant Performance Report</b></td>
