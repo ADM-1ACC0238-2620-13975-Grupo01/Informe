@@ -2,6 +2,8 @@
 
 ## 4.2.3. Sprint 3
 
+<!-- Documentation marker: Sprint 3 section. -->
+
 El Sprint 3 corresponde al TB2 y completa el producto según el Product Backlog: el consentimiento del ganadero sobre el acceso veterinario, las notificaciones locales de las actividades, la sincronización con claves de idempotencia y detección de conflictos, la accesibilidad y la automatización de las pruebas de los flujos críticos. Su alcance se desarrolló en las ramas feature/TS-007-idempotent-sync del backend (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-backend>) y feature/TS-007-US-020-android-sync-and-consent de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>), integradas en main el 2026-11-27, y feature/TS-006-flutter-foundation de la aplicación Flutter (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-flutter>), integrada en main el 2026-11-29. Esta sección documenta lo construido y verificado hasta el 2026-11-23 en el backend y en Android y hasta el 2026-11-29 en Flutter, y señala de forma explícita lo que sigue pendiente: la corrección de registros sanitarios con trazabilidad (US-018). Las dos aplicaciones se distribuyeron en Firebase App Distribution el 2026-11-29 y el servicio publicado en Render ya se redesplegó con el backend del sprint.
 
 <a id="toc-4-2-3-1-sprint-planning-3"></a>
