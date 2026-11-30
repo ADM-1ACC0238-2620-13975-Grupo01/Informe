@@ -1,5 +1,7 @@
 # 5.1. Software Configuration Management.
 
+<!-- Documentation marker: previous configuration management notes. -->
+
 En esta sección se detallan todas las reglas y procesos que hemos seguido en el proyecto al momento de crear y desplegar la Landing Page y Aplicación Web de AniTec. El objetivo de estas reglas y procesos es garantizar la integridad y consistencia del software, desde el inicio hasta el despliegue y mantenimiento.
 
 ## 5.1.1. Software Development Environment Configuration.
