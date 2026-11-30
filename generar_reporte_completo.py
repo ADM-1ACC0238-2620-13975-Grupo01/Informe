@@ -242,6 +242,7 @@ def render_source(name: str) -> str:
         )
     contents = rewrite_refs(contents, source)
     contents = add_toc_anchors(contents)
+    # Match bounded-context Markdown files under chapter-2 (sections 2.6.1 through 2.6.9).
     if re.fullmatch(r"chapter-2/2-6-[1-9]-Bounded-Context-.*\.md", name):
         contents = re.sub(r"<table\b([^>]*)>", table_font_size, contents, flags=re.IGNORECASE)
     return contents
