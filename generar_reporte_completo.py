@@ -198,6 +198,7 @@ def rewrite_refs(contents: str, source: Path) -> str:
 
 def add_toc_anchors(contents: str) -> str:
     """Añade antes de cada encabezado el ancla <a id> que usa el índice, sin duplicar las existentes."""
+    # Collect existing anchor IDs or names already present in the document.
     existing = set(re.findall(r'<a\s+(?:id|name)="([^"]+)"', contents, flags=re.IGNORECASE))
     lines = contents.splitlines()
     result = []
