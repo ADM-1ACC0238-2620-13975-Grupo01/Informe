@@ -136,7 +136,7 @@ def first_anchor(path: Path) -> str:
     return anchor
 
 
-# Ancla de destino de cada archivo y lista de imágenes locales que no existen.
+# Map each registered source path to its first anchor identifier.
 source_anchors = {path: first_anchor(path) for path in all_sources}
 missing_resources: list[tuple[str, str]] = []
 
