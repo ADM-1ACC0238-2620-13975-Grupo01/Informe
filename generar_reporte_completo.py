@@ -230,6 +230,7 @@ def table_font_size(match: re.Match[str]) -> str:
 
 def render_source(name: str) -> str:
     """Lee un archivo de markdown/content y lo prepara para el informe: enlaces, anclas y tablas."""
+    # Resolve the target Markdown source path inside CONTENT.
     source = (CONTENT / name).resolve()
     contents = source.read_text(encoding="utf-8-sig")
     if name == "conclusiones.md":
