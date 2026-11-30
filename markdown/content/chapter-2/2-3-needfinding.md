@@ -127,3 +127,5 @@ Siguiendo el concepto de **Ubiquitous Language** propuesto por Evans (2003), se 
 | **Draft Record**            | Borrador                 | Registro temporal guardado en el dispositivo cuando el usuario aún no puede completar o sincronizar una operación por falta de red o tiempo.            |
 | **Accessibility**           | Accesibilidad            | Conjunto de prácticas de diseño móvil que facilitan el uso de la aplicación a personas con distintos niveles de experiencia digital o limitaciones.     |
 | **Internationalization**    | Internacionalización     | Capacidad de la aplicación móvil para adaptar idioma, formatos y textos a diferentes contextos regionales sin cambiar la lógica del producto.           |
+
+<!-- Revision de contenido: 2-3-needfinding; ronda 1. -->
