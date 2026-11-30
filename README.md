@@ -273,3 +273,5 @@
 ### [Bibliografía](./markdown/content/bibliografia.md)
 
 ### [Anexos](./markdown/content/anexos.md)
+
+<!-- Revision de contenido: README; ronda 1. -->
