@@ -1,6 +1,6 @@
 # Project Report Collaboration Insights
 
-<!-- Documentation marker: team collaboration section. -->
+<!-- Actualizar métricas y evidencias de colaboración desde el mismo corte de los cuatro repositorios. -->
 
 ## Repositorios del proyecto
 
