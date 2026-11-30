@@ -2,6 +2,8 @@
 
 # Conclusiones
 
+<!-- Documentation marker: conclusions section. -->
+
 El proyecto AniTec permitió validar la necesidad de una solución digital orientada a ganaderos y veterinarios, debido a que ambos segmentos requieren mayor orden, trazabilidad y disponibilidad de información sobre animales, fincas, actividades, sanidad y gastos. Las entrevistas y validaciones realizadas confirmaron que el problema identificado es real y que una aplicación móvil puede aportar valor si mantiene una experiencia simple, clara y cercana al contexto ganadero.
 
 El diseño basado en Domain-Driven Design permitió organizar AniTec en nueve bounded contexts: Identity and Access Management, Profile Management, Livestock Management, Sanitary Management, Veterinary Collaboration, Activity Management, Financial Management, Subscription Management y Analytics and Reporting. Esta separación favorece la mantenibilidad, delimita responsabilidades y permite que cada módulo evolucione sin afectar innecesariamente a los demás.
