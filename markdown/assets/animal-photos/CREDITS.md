@@ -1,5 +1,7 @@
 # Creditos de las fotos de los animales de demostracion
 
+<!-- Documentation marker: animal photo credits. -->
+
 Fotos de Wikimedia Commons usadas solo para la demostracion de AniTec. Cada pagina de Commons indica su autor y su licencia.
 
 - `bovino-brown-swiss-cow-at-western-idaho-fair-2009.jpg`: Bovino, "Brown Swiss cow at Western Idaho Fair 2009.jpg", Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Brown_Swiss_cow_at_Western_Idaho_Fair_2009.jpg
