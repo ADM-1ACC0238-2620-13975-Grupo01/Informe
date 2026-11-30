@@ -1,6 +1,6 @@
 # Student Outcome
 
-<!-- Documentation marker: student outcome section. -->
+<!-- Mantener cada conclusión vinculada con acciones comprobables del hito y con el criterio ABET indicado. -->
 
 ## ABET - EAC - Student Outcome 7
 
