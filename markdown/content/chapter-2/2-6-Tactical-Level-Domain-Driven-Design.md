@@ -33,3 +33,5 @@ Para mantener el informe legible, las fichas individuales se reservan para aggre
     <tr><td>2.6.9</td><td><a href="./2-6-9-Bounded-Context-Analytics-and-Reporting.md">Analytics and Reporting</a></td><td>Analytics</td><td>Construir proyecciones y métricas de consulta para los dashboards sin adquirir propiedad sobre los registros de los contextos fuente.</td></tr>
   </tbody>
 </table>
+
+<!-- Revision de contenido: 2-6-Tactical-Level-Domain-Driven-Design; ronda 1. -->
