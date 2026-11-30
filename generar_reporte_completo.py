@@ -250,6 +250,7 @@ def render_source(name: str) -> str:
 
 def needs_section_page_break(name: str) -> bool:
     """Inicia en página nueva las secciones x.2+ y cada bounded context 2.6.x."""
+    # Resolve the source file under CONTENT and read UTF-8 text (stripping optional BOM).
     source = (CONTENT / name).resolve()
     contents = source.read_text(encoding="utf-8-sig")
     heading = re.search(r"^#{1,6}\s+(.+?)\s*$", contents, flags=re.MULTILINE)
