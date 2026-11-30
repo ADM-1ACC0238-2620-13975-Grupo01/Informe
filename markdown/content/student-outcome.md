@@ -1,5 +1,7 @@
 # Student Outcome
 
+<!-- Documentation marker: student outcome section. -->
+
 ## ABET - EAC - Student Outcome 7
 
 **Criterio:** La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas.
