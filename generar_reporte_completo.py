@@ -216,6 +216,7 @@ def add_toc_anchors(contents: str) -> str:
 def table_font_size(match: re.Match[str]) -> str:
     """Reduce el tamaño de letra de una tabla HTML, salvo las tablas centradas de la carátula."""
     attributes = match.group(1)
+    # Preserve tables with an explicit align attribute (such as the cover roster table).
     if re.search(r"\balign\s*=", attributes, flags=re.IGNORECASE):
         return match.group(0)  # Conserva la tabla de integrantes de la carátula.
     style = re.search(r'\bstyle="([^"]*)"', attributes, flags=re.IGNORECASE)
