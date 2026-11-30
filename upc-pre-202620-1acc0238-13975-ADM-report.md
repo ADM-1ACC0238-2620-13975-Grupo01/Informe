@@ -501,6 +501,8 @@ En el siguiente cuadro se describen las acciones realizadas y los enunciados de 
 
 # Objetivos SMART
 
+<!-- Documentation marker: SMART objectives section. -->
+
 Cada integrante presenta su plan profesional general incluyendo dos objetivos SMART.
 
 ## Sebastian Martin Beingolea Montalvo
