@@ -1,6 +1,6 @@
 # 1.2. Solution Profile
 
-<!-- Documentation marker: Solution Profile section. -->
+<!-- Sustentar cambios del problema o de los supuestos con entrevistas, literatura o evidencia de validación. -->
 
 ## 1.2.1. Antecedentes y problemática
 
