@@ -470,3 +470,5 @@ MySQL mantiene la persistencia autoritativa. Room y SQLite contienen únicamente
   <img src="../../assets/codefordiagrams/2-6-9-Bounded-Context-Analytics-and-Reporting/2-6-9-android-room-database-design.png" alt="Room Database Diagram de Analytics and Reporting" width="900">
   <p><i>Figura 2.6.9.6. Android Room Database Design de Analytics and Reporting. Fuente: elaboración propia a partir del esquema SQL.</i></p>
 </div>
+
+<!-- Revision de contenido: 2-6-9-Bounded-Context-Analytics-and-Reporting; ronda 1. -->
