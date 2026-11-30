@@ -105,9 +105,11 @@ Ya están publicados el video de validación de la aplicación, el About the Pro
 
 ### Videos del TB2 (Sprint 3)
 
-Con el TB2 se publican el video de validación de la aplicación y el video de exposición del trabajo.
+Con el TB2 se reúnen los videos concluidos: el video de validación de la aplicación, el About the Product, el About the Team y el video de exposición del trabajo.
 
 - **Validación de la aplicación (TB2):** [Ver video de validación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCY2-iyvHMDQqLHUNWcuXr3AVJc_J5mHQLhlVJq6c5k9mM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kw4J2W)
+- **About the Product:** [Ver video About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQDxEQIrK7VjQ6ADwwizDom8AapVOmc-QxwDfjvwhwkt_lw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UzpMky)
+- **About the Team:** [Ver video About the Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQBs8pOR_ON9R7t3I62NIdowAefCYvQ1QxYzdkCpkamyplY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=22j0OG) · [Ver en YouTube](https://youtu.be/H8bZXUCpMkE)
 - **Exposición TB2:** [Ver video de exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAhPvVF5FnDQLmpnC2hsaWqAWOhy_b9F1MEIlBdX7VPn0U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wo9k7z)
 
 ### Distribución de las aplicaciones (Firebase App Distribution)
