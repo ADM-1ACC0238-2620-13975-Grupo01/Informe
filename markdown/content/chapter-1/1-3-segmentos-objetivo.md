@@ -35,3 +35,5 @@ Las entrevistas exploratorias disponibles comprenden dos veterinarios de entre 2
 | Consideraciones de diseño | Permisos explícitos, identificación clara del cliente y del animal, formularios breves, trazabilidad de cambios y funcionamiento ante fallas de red. |
 
 Las asociaciones ganaderas, cooperativas, técnicos agropecuarios y entidades públicas son stakeholders externos que pueden facilitar adopción, capacitación o articulación. El equipo de desarrollo es un stakeholder interno. Estos actores se documentarán en el análisis correspondiente, pero no sustituyen a los dos segmentos objetivo priorizados.
+
+<!-- Revision de contenido: 1-3-segmentos-objetivo; ronda 1. -->
