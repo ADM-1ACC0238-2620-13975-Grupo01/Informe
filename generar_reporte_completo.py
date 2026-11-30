@@ -113,6 +113,7 @@ all_sources = [
     *((CONTENT / name).resolve() for name in PRE_TOC_CONTENT),
     *((CONTENT / name).resolve() for _, names in SECTIONS for name in names),
 ]
+# Build a set of registered source paths for fast set-difference lookup.
 source_set = set(all_sources)
 unlisted_sources = set(CONTENT.rglob("*.md")) - source_set
 if unlisted_sources:
