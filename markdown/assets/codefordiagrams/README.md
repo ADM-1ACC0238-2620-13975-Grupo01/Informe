@@ -1,5 +1,7 @@
 # Diagramas C4 de AniTec
 
+<!-- Documentation marker: diagram sources overview. -->
+
 El archivo `anitec-software-architecture.dsl` contiene un único modelo consistente y tres vistas exportables:
 
 | Vista en Structurizr | Sección del informe | Nombre esperado del archivo exportado |
