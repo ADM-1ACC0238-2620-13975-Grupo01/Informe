@@ -1,3 +1,4 @@
+<!-- Portada y tabla de contenido principal del informe; mantener los enlaces relativos al reorganizar capítulos. -->
 <br/>
 <div align="center">
   <img src="./markdown/assets/upc_logo.png" alt="UPC Logo" width="80">

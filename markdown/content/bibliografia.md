@@ -3,6 +3,7 @@
 # Bibliografía
 
 <!-- Documentation marker: bibliography section. -->
+<!-- Referencias en orden alfabético y formato APA 7; conservar las etiquetas HTML para la sangría francesa del PDF. -->
 
 <p style="margin-left:36px; text-indent:-36px;">AgriWebb. (s. f.-a). <em>AgriWebb mobile app</em>. Recuperado el 13 de septiembre de 2026, de https://www.agriwebb.com/mobile-app/</p>
 
