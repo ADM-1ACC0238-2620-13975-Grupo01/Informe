@@ -1,5 +1,7 @@
 # 4.8. Database Design.
 
+<!-- Documentation marker: previous database design notes. -->
+
 El diseño de base de datos de AniTec se plantea sobre un modelo relacional implementado con MySQL. Esta decisión permite organizar la información principal de la aplicación en tablas relacionadas mediante primary keys y foreign keys, manteniendo consistencia entre los datos de usuarios, ganadería, sanidad, actividades, finanzas, analíticas, dispositivos IoT y suscripciones.
 
 La persistencia se encuentra organizada de acuerdo con los bounded contexts definidos para la solución. IAM almacena los usuarios y credenciales de acceso; Profiles guarda la información personal de los usuarios; Livestock persiste hatos y animales; Sanitary registra eventos sanitarios; Activities almacena actividades de finca; Financial conserva ingresos y egresos; Analytics registra métricas de reportes; Devices y Metrics almacenan dispositivos IoT y sus lecturas; Subscriptions gestiona planes, suscripciones y pagos de prueba; y Clients representa la relación entre veterinarios y ganaderos.
