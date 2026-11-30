@@ -275,3 +275,5 @@
 - [Anexos](#toc-anexos)
 
 <div style="page-break-before: always;"></div>
+
+<!-- Revision de contenido: caratula; ronda 1. -->
