@@ -1,6 +1,6 @@
 # 1.3. Segmentos objetivo
 
-<!-- Documentation marker: target segments section. -->
+<!-- Diferenciar evidencia observada de supuestos pendientes al actualizar las características de cada segmento. -->
 
 AniTec prioriza dos segmentos que participan directamente en el registro y uso de la información ganadera: pequeños y medianos ganaderos y veterinarios de campo. Esta delimitación permite diseñar los flujos móviles alrededor de tareas concretas y evita considerar como usuarios principales a organizaciones que solo cumplen un rol de apoyo o influencia.
 
