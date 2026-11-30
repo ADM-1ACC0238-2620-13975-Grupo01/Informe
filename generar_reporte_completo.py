@@ -193,6 +193,7 @@ def rewrite_refs(contents: str, source: Path) -> str:
         return prefix + new_target + suffix
 
     return re.sub(r"(!?\[[^]\n]*\]\()(<[^>\n]+>|[^)\n]+)(\))", markdown_link, contents)
+    # Rewrite Markdown links and image links using the markdown_link replacement callback.
 
 
 def add_toc_anchors(contents: str) -> str:
