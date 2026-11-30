@@ -296,7 +296,7 @@ for chapter, names in SECTIONS:
 parts.append("</div>")
 
 report = "\n\n".join(parts).rstrip() + "\n"
-# En la versión destinada a PDF, nombres y firmas se leen como texto normal.
+# Strip inline HTML code tags and Markdown backticks from the generated report text.
 report = report.replace("<code>", "").replace("</code>", "").replace("`", "")
 OUTPUT.write_text(report, encoding="utf-8")
 
