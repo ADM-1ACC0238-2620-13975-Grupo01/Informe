@@ -2,6 +2,8 @@
 
 # Anexos
 
+<!-- Documentation marker: annexes section. -->
+
 Los siguientes anexos reúnen los enlaces disponibles hasta el TB2. Se incluyen las evidencias utilizadas en los capítulos I y II, los repositorios vigentes del curso, los despliegues del producto web tomado como base, el video de exposición del TB1 y los videos de ejecución del Sprint 1. Los recursos correspondientes al AV2 (videos y vínculos de distribución de las aplicaciones) y los del TB2 (video de validación de la aplicación y video de exposición) se agregan al anexo F.
 
 <div style="page-break-before: always;"></div>
