@@ -67,6 +67,8 @@
 
 # Registro de versiones del informe
 
+<!-- Documentation marker: version log section. -->
+
 Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicaciones para Dispositivos Móviles, las de la versión 2, al TB1 (Sprint 1) y las de la versión 3, al AV2 (Sprint 2). La fecha indica la actualización de este registro.
 
 | Versión | Fecha | Autor | Descripción de modificación |
