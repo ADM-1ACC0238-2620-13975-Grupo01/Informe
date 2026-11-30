@@ -10258,6 +10258,8 @@ Esta sección registra el avance de la Landing Page, los Web Services y las apli
 
 ## 4.2.1. Sprint 1
 
+<!-- Documentation marker: Sprint 1 section. -->
+
 El Sprint 1 corresponde al TB1 y establece la base ejecutable de los productos de AniTec. Su alcance es el publicado en la rama main del repositorio de la aplicación Android (<https://github.com/ADM-1ACC0238-2620-13975-Grupo01/anitec-android>): la Landing Page, la adaptación del backend para el uso móvil y la aplicación Android nativa con autenticación, gestión de fincas, corrales y animales, y registros sanitarios básicos. La aplicación Flutter queda como placeholder para un sprint posterior.
 
 <a id="toc-4-2-1-1-sprint-planning-1"></a>
