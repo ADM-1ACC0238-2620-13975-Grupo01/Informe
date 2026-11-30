@@ -491,3 +491,5 @@ MySQL mantiene la persistencia autoritativa. Room y SQLite contienen únicamente
   <p><i>Figura 2.6.1.6. Android Room Database Design de Identity and Access Management. Fuente: elaboración propia a partir del esquema SQL.</i></p>
 </div>
 
+
+<!-- Revision de contenido: 2-6-1-Bounded-Context-Identity-and-Access-Management; ronda 1. -->
