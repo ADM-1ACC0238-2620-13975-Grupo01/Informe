@@ -96,6 +96,7 @@ Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicacion
 | 4.5 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Texto de los términos de servicio sin la frase de borrador; publicación de Android 0.3.2 y Flutter 1.1.1 en Firebase App Distribution y nuevo enlace del video About the Product. |
 | 4.6 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Actualización del Student Outcome con las acciones y conclusiones del TB2 según las tareas del Sprint 3 del Product Backlog, y nuevo Performance Report del TB2. |
 | 4.7 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Corrección de la solicitud de acceso del veterinario en el release de Android y publicación de la versión 0.3.3 en Firebase App Distribution, con su evidencia. |
+| 4.8 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Incorporación al anexo F de los enlaces del video de validación de la aplicación y del video de exposición del TB2. |
 
 
 <div style="page-break-before: always;"></div>
@@ -12566,7 +12567,7 @@ El video About the Team presenta la participación de los integrantes del equipo
 
 # Anexos
 
-Los siguientes anexos reúnen los enlaces disponibles hasta el TB1. Se incluyen las evidencias utilizadas en los capítulos I y II, los repositorios vigentes del curso, los despliegues del producto web tomado como base, el video de exposición del TB1 y los videos de ejecución del Sprint 1. Los recursos correspondientes al AV2 (videos y vínculos de distribución de las aplicaciones) se agregan al anexo F, y los de validación de la aplicación móvil y de los siguientes sprints se incorporarán cuando sean elaborados.
+Los siguientes anexos reúnen los enlaces disponibles hasta el TB2. Se incluyen las evidencias utilizadas en los capítulos I y II, los repositorios vigentes del curso, los despliegues del producto web tomado como base, el video de exposición del TB1 y los videos de ejecución del Sprint 1. Los recursos correspondientes al AV2 (videos y vínculos de distribución de las aplicaciones) y los del TB2 (video de validación de la aplicación y video de exposición) se agregan al anexo F.
 
 <div style="page-break-before: always;"></div>
 
@@ -12644,7 +12645,7 @@ Estos enlaces corresponden al trabajo anterior que sirve como punto de partida. 
 
 ## Anexo F. Videos de exposición y validación
 
-Hasta el AV1 no se habían incorporado enlaces públicos de videos. Con el TB1 se incorporan el video de exposición y los videos de ejecución del Sprint 1; las entrevistas de validación de la aplicación móvil, el video About the Product y el video About the Team se añadirán en los hitos que correspondan.
+Hasta el AV1 no se habían incorporado enlaces públicos de videos. Con el TB1 se incorporan el video de exposición y los videos de ejecución del Sprint 1; el video de validación de la aplicación, el About the Product, el About the Team y los videos de ejecución del Sprint 2 se incorporaron con el AV2, y el video de validación de la aplicación y el video de exposición del TB2 se incorporan con el TB2.
 
 ### Video de exposición del TB1
 
@@ -12666,6 +12667,13 @@ Ya están publicados el video de validación de la aplicación, el About the Pro
 - **Ejecución del Sprint 2 (Backend):** [Ver video de ejecución](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCERFJ0rj7SR6dhIdCez6aFAYny-M67fgmsw5IKjxa5TCY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=nWZUtK)
 - **Ejecución del Sprint 2 (aplicación Android):** [Ver video de ejecución](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQDiiPLM7lSIRq_AXq1quEsJAZQSdmpDRQIoMTHSdPOcd-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7F7dcc)
 - **Ejecución del Sprint 2 (aplicación Flutter):** [Ver video de ejecución](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQBwHgm1H2tgTIanbLuMtNRjAXwEqHOK2LyV-QCR77hd8SQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KfXcaf)
+
+### Videos del TB2 (Sprint 3)
+
+Con el TB2 se publican el video de validación de la aplicación y el video de exposición del trabajo.
+
+- **Validación de la aplicación (TB2):** [Ver video de validación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCY2-iyvHMDQqLHUNWcuXr3AVJc_J5mHQLhlVJq6c5k9mM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kw4J2W)
+- **Exposición TB2:** [Ver video de exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAhPvVF5FnDQLmpnC2hsaWqAWOhy_b9F1MEIlBdX7VPn0U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wo9k7z)
 
 ### Distribución de las aplicaciones (Firebase App Distribution)
 

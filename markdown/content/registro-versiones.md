@@ -29,3 +29,4 @@ Las entradas de la versión 1 corresponden al avance AV1 del curso de Aplicacion
 | 4.5 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Texto de los términos de servicio sin la frase de borrador; publicación de Android 0.3.2 y Flutter 1.1.1 en Firebase App Distribution y nuevo enlace del video About the Product. |
 | 4.6 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Actualización del Student Outcome con las acciones y conclusiones del TB2 según las tareas del Sprint 3 del Product Backlog, y nuevo Performance Report del TB2. |
 | 4.7 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Corrección de la solicitud de acceso del veterinario en el release de Android y publicación de la versión 0.3.3 en Firebase App Distribution, con su evidencia. |
+| 4.8 | 30/11/2026 | Josep Eliu Melgarejo Quiroz | Incorporación al anexo F de los enlaces del video de validación de la aplicación y del video de exposición del TB2. |
