@@ -3,6 +3,7 @@
 # Conclusiones
 
 <!-- Documentation marker: conclusions section. -->
+<!-- Las conclusiones sintetizan evidencia ya presentada; evitar introducir aquí funcionalidades no demostradas. -->
 
 El proyecto AniTec permitió validar la necesidad de una solución digital orientada a ganaderos y veterinarios, debido a que ambos segmentos requieren mayor orden, trazabilidad y disponibilidad de información sobre animales, fincas, actividades, sanidad y gastos. Las entrevistas y validaciones realizadas confirmaron que el problema identificado es real y que una aplicación móvil puede aportar valor si mantiene una experiencia simple, clara y cercana al contexto ganadero.
 
