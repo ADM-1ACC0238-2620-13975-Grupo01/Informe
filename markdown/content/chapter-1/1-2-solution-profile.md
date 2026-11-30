@@ -197,3 +197,5 @@ El Lean UX Canvas es una herramienta de diseño centrado en el usuario que permi
 
 ![Lean UX Canvas](../../assets/chapter-1/lean_ux_canvas.png)
 Enlace para acceder al Lean UX Canvas en Mural: https://tinyurl.com/LeanUxCanvasMural
+
+<!-- Revision de contenido: 1-2-solution-profile; ronda 1. -->
