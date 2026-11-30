@@ -178,7 +178,7 @@ def rewrite_refs(contents: str, source: Path) -> str:
             rewritten = quote(rewritten, safe="/:#%?=&")
         return prefix + rewritten + suffix
 
-    # Primero se reescriben los atributos HTML y luego los enlaces Markdown.
+    # Rewrite double-quoted src and href HTML attributes case-insensitively using html_attribute.
     contents = re.sub(r'((?:src|href)\s*=\s*")([^"]+)(")', html_attribute, contents, flags=re.IGNORECASE)
 
     def markdown_link(match: re.Match[str]) -> str:
