@@ -2,7 +2,7 @@
 
 # Objetivos SMART
 
-<!-- Documentation marker: SMART objectives section. -->
+<!-- Verificar que cada objetivo conserve indicador, plazo y relación explícita con el perfil profesional. -->
 
 Cada integrante presenta su plan profesional general incluyendo dos objetivos SMART.
 
