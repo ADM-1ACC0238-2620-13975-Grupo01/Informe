@@ -271,7 +271,7 @@ def needs_section_page_break(name: str) -> bool:
     )
 
 
-# Armado: carátula, registro y colaboración, índice y después los capítulos en orden.
+# Initialize report parts with the trimmed cover and an outer styled container div.
 parts = [cover.strip(), '<div style="font-size: 20px; line-height: 1.8;">']
 for name in PRE_TOC_CONTENT:
     parts.extend(['<div style="page-break-before: always;"></div>', render_source(name)])
